@@ -1,8 +1,6 @@
 .venv/
 __pycache__/
-output/
 done.txt
 done.json
-output_backgrounds/
 backgrounds.done.json
 export/.blurhash_cache.json
