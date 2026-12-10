@@ -1,0 +1,202 @@
+[
+  {
+    "node": "jungle_temple",
+    "category": [
+      "Jungle",
+      "Earth",
+      "Ancient",
+      "Mystic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: the hazy silhouettes of ancient stone temple ruins in a misty jungle, large soft shapes of trees and hanging vines, a distant pale waterfall, and diffused warm sunlight through the canopy. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "deep_ocean_abyss",
+    "category": [
+      "Ocean",
+      "Water",
+      "Deep Sea",
+      "Mystic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a deep blue ocean abyss with soft beams of light fading down from the surface, the dim blurred shapes of coral cliffs on both sides, and dark blue depths below. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "coral_reef_lagoon",
+    "category": [
+      "Ocean",
+      "Water",
+      "Tropical",
+      "Calm"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a calm shallow tropical lagoon seen underwater, softly blurred coral shapes along the bottom, pale sand, and gentle turquoise water fading into the distance. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "volcanic_crater",
+    "category": [
+      "Volcano",
+      "Fire",
+      "Danger",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a smoky volcanic crater with the soft orange glow of lava far in the distance, hazy dark rock silhouettes, and a sky of thick ash clouds lit from below. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "frozen_glacier_cavern",
+    "category": [
+      "Ice",
+      "Water",
+      "Cave",
+      "Calm"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a pale blue glacier ice cavern with smooth translucent ice walls, a wide bright opening, and a faint aurora glow in the sky beyond. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "haunted_graveyard",
+    "category": [
+      "Graveyard",
+      "Dark",
+      "Horror",
+      "Night"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a foggy moonlit graveyard with the faint silhouettes of tombstones, dead trees and a ruined chapel dissolving into thick mist, under a large pale moon. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "celestial_sky_sanctuary",
+    "category": [
+      "Sky",
+      "Light",
+      "Holy",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a sea of soft clouds at golden sunrise with the hazy silhouettes of tall white marble columns floating in the distance. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "dark_demon_castle",
+    "category": [
+      "Castle",
+      "Dark",
+      "Fiend",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: the distant hazy silhouette of a spired dark fortress on a cliff under a deep red stormy sky, softened by mist. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "floating_sky_islands",
+    "category": [
+      "Sky",
+      "Wind",
+      "Fantasy",
+      "Calm"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a bright blue sky with soft sunlit clouds and the hazy silhouettes of floating grassy islands with pale waterfalls in the distance. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "crystal_cavern",
+    "category": [
+      "Cave",
+      "Earth",
+      "Crystal",
+      "Mystic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a dim underground cavern with large softly glowing violet and blue crystal shapes, blurred reflections on a still pool, and a gentle purple haze. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "steampunk_factory_city",
+    "category": [
+      "City",
+      "Machine",
+      "Steampunk",
+      "Industrial"
+    ],
+    "prompt": "Create a soft fantasy trading card background: the hazy silhouettes of brass towers, chimneys and giant gears in a steamy industrial city under a smoky orange sunset sky. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "cherry_blossom_shrine",
+    "category": [
+      "Shrine",
+      "Light",
+      "Japanese",
+      "Calm"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a misty Japanese mountain shrine at dusk with the soft silhouette of a red torii gate, blurred pink cherry blossom trees and warm lantern glow. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "storm_plains",
+    "category": [
+      "Plains",
+      "Thunder",
+      "Wind",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a vast grassland under huge dark storm clouds with a soft distant flash of lightning on the horizon and grass blurred by the wind. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "enchanted_forest",
+    "category": [
+      "Forest",
+      "Earth",
+      "Fairy",
+      "Mystic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a twilight forest of large soft tree silhouettes, gentle blue and gold glows of light between the trunks, and low mist over a mossy path. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "cosmic_void_rift",
+    "category": [
+      "Space",
+      "Dark",
+      "Cosmic",
+      "Mystic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a deep space background of soft swirling purple and blue nebula clouds, faint blurred stars and a soft distant glow of a rift. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "desert_pharaoh_tomb",
+    "category": [
+      "Desert",
+      "Earth",
+      "Ancient Egypt",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: warm golden sand dunes with the hazy silhouettes of distant pyramids and colossal statues behind heat shimmer under a pale hazy sun. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "neon_cyber_city",
+    "category": [
+      "City",
+      "Machine",
+      "Cyber",
+      "Night"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a rainy futuristic city at night reduced to blurred bokeh of cyan and magenta neon lights and soft silhouettes of towers. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "thunder_mountain_peaks",
+    "category": [
+      "Mountain",
+      "Thunder",
+      "Wind",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: hazy silhouettes of jagged mountain peaks among dark storm clouds with a soft distant glow of lightning. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "swamp_of_shadows",
+    "category": [
+      "Swamp",
+      "Dark",
+      "Poison",
+      "Horror"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a murky swamp of soft twisted tree silhouettes in thick grey-green mist with a few faint blurred glowing lights. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  },
+  {
+    "node": "dragon_lair_treasure",
+    "category": [
+      "Cave",
+      "Fire",
+      "Treasure",
+      "Epic"
+    ],
+    "prompt": "Create a soft fantasy trading card background: a large dim cave with a warm golden glow from distant softly blurred piles of treasure and flickering firelight on the cave walls. Art style: painterly fantasy trading card backdrop in the late-1990s / early-2000s Japanese card art tradition, painted as a SOFT, OUT-OF-FOCUS BACKGROUND PLATE: loose impressionistic brushwork, large simple shapes, smooth airbrushed gradients, thick atmospheric haze, and a very shallow depth of field so the whole scene looks gently blurred like a camera background with soft bokeh. No crisp edges, no fine textures, no small particles, sparks, petals or debris. Tonal design for compositing a character on top: low contrast, muted and slightly desaturated colors, soft mid-tone values with no pure black and no blown-out white, a gentle darker vignette toward the edges and corners, and a faint soft glow of light in the center behind where a monster will stand. The center is the emptiest and calmest part of the image. Pure environment with NO creatures, NO animals, NO people, NO characters. Full-bleed image filling the entire canvas, no border, no frame, no card layout, no text, no logo. NOT photorealistic, NOT 3D render, NOT sharp, NOT highly detailed."
+  }
+]

@@ -1,0 +1,342 @@
+[
+  {
+    "node": "jungle_temple",
+    "category": [
+      "Jungle",
+      "Earth",
+      "Ancient",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/jungle_temple/jungle_temple_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TaF6I0oe02%Mj[M{IUj[s:oIj[WX"
+      }
+    ]
+  },
+  {
+    "node": "deep_ocean_abyss",
+    "category": [
+      "Ocean",
+      "Water",
+      "Deep Sea",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/deep_ocean_abyss/deep_ocean_abyss_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TO7{N}adHq*0aeMxVrkCkWbbkCad"
+      }
+    ]
+  },
+  {
+    "node": "coral_reef_lagoon",
+    "category": [
+      "Ocean",
+      "Water",
+      "Tropical",
+      "Calm"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/coral_reef_lagoon/coral_reef_lagoon_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TRENqrt68xTyWXRk-:WVD*icoet6"
+      }
+    ]
+  },
+  {
+    "node": "volcanic_crater",
+    "category": [
+      "Volcano",
+      "Fire",
+      "Danger",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/volcanic_crater/volcanic_crater_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TMFq]%s.0f^*xZay57oy%1W;R+M|"
+      }
+    ]
+  },
+  {
+    "node": "frozen_glacier_cavern",
+    "category": [
+      "Ice",
+      "Water",
+      "Cave",
+      "Calm"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/frozen_glacier_cavern/frozen_glacier_cavern_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TjHMflof8_a#aej[4TWVs.t7j[WB"
+      }
+    ]
+  },
+  {
+    "node": "haunted_graveyard",
+    "category": [
+      "Graveyard",
+      "Dark",
+      "Horror",
+      "Night"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/haunted_graveyard/haunted_graveyard_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TPDJS2xu01t8t7RjD*j[t6-:WBM|"
+      }
+    ]
+  },
+  {
+    "node": "celestial_sky_sanctuary",
+    "category": [
+      "Sky",
+      "Light",
+      "Holy",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/celestial_sky_sanctuary/celestial_sky_sanctuary_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TWNT2Qt64;?afiRk0Mf6R*xsWVRk"
+      }
+    ]
+  },
+  {
+    "node": "dark_demon_castle",
+    "category": [
+      "Castle",
+      "Dark",
+      "Fiend",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/dark_demon_castle/dark_demon_castle_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TJB{JwNaEMrst6of0fxZ$*kVM|R*"
+      }
+    ]
+  },
+  {
+    "node": "floating_sky_islands",
+    "category": [
+      "Sky",
+      "Wind",
+      "Fantasy",
+      "Calm"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/floating_sky_islands/floating_sky_islands_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TWKe+bt74oo#R.n#02R-n3%2acSh"
+      }
+    ]
+  },
+  {
+    "node": "crystal_cavern",
+    "category": [
+      "Cave",
+      "Earth",
+      "Crystal",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/crystal_cavern/crystal_cavern_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TXBf;#adD$oLWAWUDzW;t7R%ogog"
+      }
+    ]
+  },
+  {
+    "node": "steampunk_factory_city",
+    "category": [
+      "City",
+      "Machine",
+      "Steampunk",
+      "Industrial"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/steampunk_factory_city/steampunk_factory_city_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TWIpq]jt0g-UWVj[0gay%1SNf6WB"
+      }
+    ]
+  },
+  {
+    "node": "cherry_blossom_shrine",
+    "category": [
+      "Shrine",
+      "Light",
+      "Japanese",
+      "Calm"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/cherry_blossom_shrine/cherry_blossom_shrine_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TNDlTlkC0K%4ayWA56ni-ot5s:WB"
+      }
+    ]
+  },
+  {
+    "node": "storm_plains",
+    "category": [
+      "Plains",
+      "Thunder",
+      "Wind",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/storm_plains/storm_plains_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TI8#KRofMytTflj=4TWWxtNEkBae"
+      }
+    ]
+  },
+  {
+    "node": "enchanted_forest",
+    "category": [
+      "Forest",
+      "Earth",
+      "Fairy",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/enchanted_forest/enchanted_forest_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TMBM}csl4of-oMoJ0KW?-pn~WXR*"
+      }
+    ]
+  },
+  {
+    "node": "cosmic_void_rift",
+    "category": [
+      "Space",
+      "Dark",
+      "Cosmic",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/cosmic_void_rift/cosmic_void_rift_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TRBDN+t8D#RiWAkC9DWAxvxvkDWA"
+      }
+    ]
+  },
+  {
+    "node": "desert_pharaoh_tomb",
+    "category": [
+      "Desert",
+      "Earth",
+      "Ancient Egypt",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/desert_pharaoh_tomb/desert_pharaoh_tomb_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TVNcG+WD0L?^oeVs9cWVS4$yRkRk"
+      }
+    ]
+  },
+  {
+    "node": "neon_cyber_city",
+    "category": [
+      "City",
+      "Machine",
+      "Cyber",
+      "Night"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/neon_cyber_city/neon_cyber_city_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TUA1SUkWISe;kCWADgRitRogV@so"
+      }
+    ]
+  },
+  {
+    "node": "thunder_mountain_peaks",
+    "category": [
+      "Mountain",
+      "Thunder",
+      "Wind",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/thunder_mountain_peaks/thunder_mountain_peaks_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TC7UJBoI9E%3oMRj4mog-;E0a#%2"
+      }
+    ]
+  },
+  {
+    "node": "swamp_of_shadows",
+    "category": [
+      "Swamp",
+      "Dark",
+      "Poison",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/swamp_of_shadows/swamp_of_shadows_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TKCGxnay4U%Mj[WA4Uof%LWBWBWB"
+      }
+    ]
+  },
+  {
+    "node": "dragon_lair_treasure",
+    "category": [
+      "Cave",
+      "Fire",
+      "Treasure",
+      "Epic"
+    ],
+    "images": [
+      {
+        "file": "output_backgrounds/dragon_lair_treasure/dragon_lair_treasure_1.png",
+        "width": 896,
+        "height": 1200,
+        "blurhash": "TMC60-WC9bS4azjs0goe%1sSj[j["
+      }
+    ]
+  }
+]

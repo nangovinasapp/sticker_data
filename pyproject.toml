@@ -1,0 +1,13 @@
+[project]
+name = "flow-image-batch"
+version = "0.1.0"
+description = "Batch-generate Nano Banana images through your own Google Flow account (via gflow-cli)"
+requires-python = ">=3.11"
+dependencies = [
+    "gflow-cli>=0.115.0",
+    "rembg[cpu]>=2.0.60",
+    "pillow>=10",
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "blurhash-python>=1.2.2",
+]

@@ -1,0 +1,758 @@
+[
+  {
+    "node": "red_yellow_dragon",
+    "category": [
+      "Dragon",
+      "Fire",
+      "Light",
+      "Legendary"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/red_yellow_dragon/red_yellow_dragon_1_cutout.png",
+        "original": "output/original/red_yellow_dragon/red_yellow_dragon_1.png",
+        "width": 946,
+        "height": 910,
+        "blurhash": "UeNK0K%L?bofMwaeRkt7_NofWqjZx^oztRRj"
+      }
+    ]
+  },
+  {
+    "node": "lotus_warrior",
+    "category": [
+      "Fairy",
+      "Plant",
+      "Light",
+      "Elegant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/lotus_warrior/lotus_warrior_1_cutout.png",
+        "original": "output/original/lotus_warrior/lotus_warrior_1.png",
+        "width": 717,
+        "height": 875,
+        "blurhash": "ToPPv2V@_NxtfkbH?vt7M{M|aft7"
+      }
+    ]
+  },
+  {
+    "node": "obsidian_magma_dragon",
+    "category": [
+      "Dragon",
+      "Fire",
+      "Volcanic",
+      "Dark"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/obsidian_magma_dragon/obsidian_magma_dragon_1_cutout.png",
+        "original": "output/original/obsidian_magma_dragon/obsidian_magma_dragon_1.png",
+        "width": 950,
+        "height": 865,
+        "blurhash": "UiMtBgRj~qtRV@j@M{oz?bRPIAxutRWBt7s:"
+      }
+    ]
+  },
+  {
+    "node": "starlight_sorceress",
+    "category": [
+      "Spellcaster",
+      "Light",
+      "Cosmic",
+      "Elegant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/starlight_sorceress/starlight_sorceress_1_cutout.png",
+        "original": "output/original/starlight_sorceress/starlight_sorceress_1.png",
+        "width": 829,
+        "height": 895,
+        "blurhash": "UkMHMut7~qxu?aWBWCae?bofM{WBNGWBRjof"
+      }
+    ]
+  },
+  {
+    "node": "thunder_titan_golem",
+    "category": [
+      "Rock",
+      "Thunder",
+      "Earth",
+      "Giant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/thunder_titan_golem/thunder_titan_golem_1_cutout.png",
+        "original": "output/original/thunder_titan_golem/thunder_titan_golem_1.png",
+        "width": 1010,
+        "height": 1000,
+        "blurhash": "UgMkFb%2_2ofkDof%2WB~WoLoeWBt7ayM|WB"
+      }
+    ]
+  },
+  {
+    "node": "crimson_samurai_spirit",
+    "category": [
+      "Warrior",
+      "Undead",
+      "Japanese",
+      "Dark"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/crimson_samurai_spirit/crimson_samurai_spirit_1_cutout.png",
+        "original": "output/original/crimson_samurai_spirit/crimson_samurai_spirit_1.png",
+        "width": 722,
+        "height": 974,
+        "blurhash": "TsN^oCt7~qozkCs:?bofD%f+WBs:"
+      }
+    ]
+  },
+  {
+    "node": "abyssal_leviathan",
+    "category": [
+      "Sea Serpent",
+      "Water",
+      "Giant",
+      "Ocean"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/abyssal_leviathan/abyssal_leviathan_1_cutout.png",
+        "original": "output/original/abyssal_leviathan/abyssal_leviathan_1.png",
+        "width": 911,
+        "height": 965,
+        "blurhash": "UrK_n7xu~Wof-;Rjs;t7?HR*WBofofR*WAof"
+      }
+    ]
+  },
+  {
+    "node": "clockwork_archangel",
+    "category": [
+      "Machine",
+      "Fairy",
+      "Light",
+      "Steampunk"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/clockwork_archangel/clockwork_archangel_1_cutout.png",
+        "original": "output/original/clockwork_archangel/clockwork_archangel_1.png",
+        "width": 911,
+        "height": 921,
+        "blurhash": "UlOplPR,.8xaVrWXR-f5_NoeIUbItSs.RiRk"
+      }
+    ]
+  },
+  {
+    "node": "venom_widow_queen",
+    "category": [
+      "Insect",
+      "Dark",
+      "Poison",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/venom_widow_queen/venom_widow_queen_1_cutout.png",
+        "original": "output/original/venom_widow_queen/venom_widow_queen_1.png",
+        "width": 948,
+        "height": 903,
+        "blurhash": "UmOp#@%M_MM{xvWBx[s;~qRkD%ofM{ofRjWB"
+      }
+    ]
+  },
+  {
+    "node": "frost_fang_wolf",
+    "category": [
+      "Beast",
+      "Water",
+      "Ice",
+      "Spirit"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/frost_fang_wolf/frost_fang_wolf_1_cutout.png",
+        "original": "output/original/frost_fang_wolf/frost_fang_wolf_1.png",
+        "width": 962,
+        "height": 909,
+        "blurhash": "UlMRJetQ?ao0kWs:aet7~WoLM{ayoKf6t7j]"
+      }
+    ]
+  },
+  {
+    "node": "phoenix_flame_monarch",
+    "category": [
+      "Winged Beast",
+      "Fire",
+      "Legendary",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/phoenix_flame_monarch/phoenix_flame_monarch_1_cutout.png",
+        "original": "output/original/phoenix_flame_monarch/phoenix_flame_monarch_1.png",
+        "width": 910,
+        "height": 940,
+        "blurhash": "UlPPZKjs?wogVYozM{ae.SfkD%ofx^jsj]R+"
+      }
+    ]
+  },
+  {
+    "node": "shadow_jester_fiend",
+    "category": [
+      "Fiend",
+      "Dark",
+      "Trickster",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/shadow_jester_fiend/shadow_jester_fiend_1_cutout.png",
+        "original": "output/original/shadow_jester_fiend/shadow_jester_fiend_1.png",
+        "width": 749,
+        "height": 951,
+        "blurhash": "TuNKI,j@~qx[j[oex[ofM{%Mjuof"
+      }
+    ]
+  },
+  {
+    "node": "emerald_forest_guardian",
+    "category": [
+      "Plant",
+      "Earth",
+      "Nature",
+      "Guardian"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/emerald_forest_guardian/emerald_forest_guardian_1_cutout.png",
+        "original": "output/original/emerald_forest_guardian/emerald_forest_guardian_1.png",
+        "width": 816,
+        "height": 911,
+        "blurhash": "UeK-tUM{~qayoyxut7j@?vWBM{xuxuofofof"
+      }
+    ]
+  },
+  {
+    "node": "cyber_blade_hunter",
+    "category": [
+      "Machine",
+      "Warrior",
+      "Cyber",
+      "Light"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/cyber_blade_hunter/cyber_blade_hunter_1_cutout.png",
+        "original": "output/original/cyber_blade_hunter/cyber_blade_hunter_1.png",
+        "width": 916,
+        "height": 947,
+        "blurhash": "UgO|z,xa~qNabcs.-VS2^+jZIAWVx]kCM|ay"
+      }
+    ]
+  },
+  {
+    "node": "desert_pharaoh_sphinx",
+    "category": [
+      "Beast",
+      "Earth",
+      "Ancient Egypt",
+      "Legendary"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/desert_pharaoh_sphinx/desert_pharaoh_sphinx_1_cutout.png",
+        "original": "output/original/desert_pharaoh_sphinx/desert_pharaoh_sphinx_1.png",
+        "width": 862,
+        "height": 831,
+        "blurhash": "UpLz?Uxt.8t7s.fQWBtR~qWBaet7xuWBogWC"
+      }
+    ]
+  },
+  {
+    "node": "undead_bone_knight",
+    "category": [
+      "Zombie",
+      "Warrior",
+      "Undead",
+      "Dark"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/undead_bone_knight/undead_bone_knight_1_cutout.png",
+        "original": "output/original/undead_bone_knight/undead_bone_knight_1.png",
+        "width": 870,
+        "height": 925,
+        "blurhash": "UwNKI+WB~qfj%Mofxuay_3t7IBayRjRjWBWB"
+      }
+    ]
+  },
+  {
+    "node": "storm_harpy_empress",
+    "category": [
+      "Winged Beast",
+      "Wind",
+      "Thunder",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/storm_harpy_empress/storm_harpy_empress_1_cutout.png",
+        "original": "output/original/storm_harpy_empress/storm_harpy_empress_1.png",
+        "width": 963,
+        "height": 998,
+        "blurhash": "UkMaL-j[_3j[t7ofWBWB~pfjIUayM{ayRjWB"
+      }
+    ]
+  },
+  {
+    "node": "crystal_unicorn_paladin",
+    "category": [
+      "Beast",
+      "Light",
+      "Crystal",
+      "Holy"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/crystal_unicorn_paladin/crystal_unicorn_paladin_1_cutout.png",
+        "original": "output/original/crystal_unicorn_paladin/crystal_unicorn_paladin_1.png",
+        "width": 847,
+        "height": 948,
+        "blurhash": "UfPQKjWC?ax[%LRjoyxt~pofIVjbRlt7juM|"
+      }
+    ]
+  },
+  {
+    "node": "iron_jaw_tyrannosaur",
+    "category": [
+      "Dinosaur",
+      "Machine",
+      "Earth",
+      "Steampunk"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/iron_jaw_tyrannosaur/iron_jaw_tyrannosaur_1_cutout.png",
+        "original": "output/original/iron_jaw_tyrannosaur/iron_jaw_tyrannosaur_1.png",
+        "width": 872,
+        "height": 871,
+        "blurhash": "UvNAert7?bofaeWBofV@~qt7M{WB%Mt7t7V@"
+      }
+    ]
+  },
+  {
+    "node": "void_eye_psychic",
+    "category": [
+      "Psychic",
+      "Dark",
+      "Cosmic",
+      "Mystery"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/void_eye_psychic/void_eye_psychic_1_cutout.png",
+        "original": "output/original/void_eye_psychic/void_eye_psychic_1.png",
+        "width": 842,
+        "height": 893,
+        "blurhash": "UsNA9]of~pof$,j[R%ay_3j]NYj[NFayk9fR"
+      }
+    ]
+  },
+  {
+    "node": "coral_mermaid_warrior",
+    "category": [
+      "Aqua",
+      "Warrior",
+      "Water",
+      "Ocean"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/coral_mermaid_warrior/coral_mermaid_warrior_1_cutout.png",
+        "original": "output/original/coral_mermaid_warrior/coral_mermaid_warrior_1.png",
+        "width": 877,
+        "height": 947,
+        "blurhash": "UiK_zbkC~qt7xZfkbbWB^+t7sAj?bvt7aKoL"
+      }
+    ]
+  },
+  {
+    "node": "inferno_demon_lord",
+    "category": [
+      "Fiend",
+      "Fire",
+      "Dark",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/inferno_demon_lord/inferno_demon_lord_1_cutout.png",
+        "original": "output/original/inferno_demon_lord/inferno_demon_lord_1.png",
+        "width": 944,
+        "height": 956,
+        "blurhash": "UmMtBftQ?vj[NGj[bbof~qflRjay%ge.t7V@"
+      }
+    ]
+  },
+  {
+    "node": "tidal_kraken_overlord",
+    "category": [
+      "Aqua",
+      "Water",
+      "Giant",
+      "Ocean"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/tidal_kraken_overlord/tidal_kraken_overlord_1_cutout.png",
+        "original": "output/original/tidal_kraken_overlord/tidal_kraken_overlord_1.png",
+        "width": 925,
+        "height": 884,
+        "blurhash": "UmJRw2t7_3WB-;t7RkRj~payaeWCRjj[V@WV"
+      }
+    ]
+  },
+  {
+    "node": "sandstorm_scorpion_king",
+    "category": [
+      "Insect",
+      "Earth",
+      "Desert",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/sandstorm_scorpion_king/sandstorm_scorpion_king_1_cutout.png",
+        "original": "output/original/sandstorm_scorpion_king/sandstorm_scorpion_king_1.png",
+        "width": 819,
+        "height": 878,
+        "blurhash": "UdMZ]*Rj_Nxu_4WCWXof~qofWVV@R+t7%LRj"
+      }
+    ]
+  },
+  {
+    "node": "lunar_owl_sage",
+    "category": [
+      "Winged Beast",
+      "Spellcaster",
+      "Light",
+      "Cosmic"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/lunar_owl_sage/lunar_owl_sage_1_cutout.png",
+        "original": "output/original/lunar_owl_sage/lunar_owl_sage_1.png",
+        "width": 945,
+        "height": 935,
+        "blurhash": "UnK-tY%M?bofozofoet7~qRkWBRjs.s:WCWC"
+      }
+    ]
+  },
+  {
+    "node": "magma_salamander",
+    "category": [
+      "Reptile",
+      "Fire",
+      "Volcanic",
+      "Beast"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/magma_salamander/magma_salamander_1_cutout.png",
+        "original": "output/original/magma_salamander/magma_salamander_1.png",
+        "width": 839,
+        "height": 855,
+        "blurhash": "UcM?}G-;_NMx^+xuIUMx~WozM{s:NGNHaexa"
+      }
+    ]
+  },
+  {
+    "node": "jade_serpent_empress",
+    "category": [
+      "Reptile",
+      "Earth",
+      "Royal",
+      "Elegant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/jade_serpent_empress/jade_serpent_empress_1_cutout.png",
+        "original": "output/original/jade_serpent_empress/jade_serpent_empress_1.png",
+        "width": 852,
+        "height": 941,
+        "blurhash": "UrM@ffV@_4kC^,V@ofofxujuM{a{NFt7WBWB"
+      }
+    ]
+  },
+  {
+    "node": "arcane_steam_mech",
+    "category": [
+      "Machine",
+      "Earth",
+      "Steampunk",
+      "Giant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/arcane_steam_mech/arcane_steam_mech_1_cutout.png",
+        "original": "output/original/arcane_steam_mech/arcane_steam_mech_1.png",
+        "width": 989,
+        "height": 977,
+        "blurhash": "UlMHGZIU_3bbxuWBt8oz~qa|M{t7oLa{M{af"
+      }
+    ]
+  },
+  {
+    "node": "blood_moon_vampire_count",
+    "category": [
+      "Zombie",
+      "Fiend",
+      "Dark",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/blood_moon_vampire_count/blood_moon_vampire_count_1_cutout.png",
+        "original": "output/original/blood_moon_vampire_count/blood_moon_vampire_count_1.png",
+        "width": 936,
+        "height": 871,
+        "blurhash": "UpMtU8of_3ofM{a{Rjay~qofRjay%gj[t7ay"
+      }
+    ]
+  },
+  {
+    "node": "glacier_mammoth_titan",
+    "category": [
+      "Beast",
+      "Water",
+      "Ice",
+      "Giant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/glacier_mammoth_titan/glacier_mammoth_titan_1_cutout.png",
+        "original": "output/original/glacier_mammoth_titan/glacier_mammoth_titan_1.png",
+        "width": 951,
+        "height": 928,
+        "blurhash": "UjMat=-;~pWB%MRjt7WB~VV@Rjofj]oLaet7"
+      }
+    ]
+  },
+  {
+    "node": "thunderbird_totem",
+    "category": [
+      "Winged Beast",
+      "Thunder",
+      "Wind",
+      "Legendary"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/thunderbird_totem/thunderbird_totem_1_cutout.png",
+        "original": "output/original/thunderbird_totem/thunderbird_totem_1.png",
+        "width": 951,
+        "height": 883,
+        "blurhash": "UvK_B:xu?bRjjskCRjog~qofj[WBxta#WBRj"
+      }
+    ]
+  },
+  {
+    "node": "plague_mushroom_wraith",
+    "category": [
+      "Plant",
+      "Dark",
+      "Poison",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/plague_mushroom_wraith/plague_mushroom_wraith_1_cutout.png",
+        "original": "output/original/plague_mushroom_wraith/plague_mushroom_wraith_1.png",
+        "width": 856,
+        "height": 892,
+        "blurhash": "UtMH7Cxv~qozofWBxuoy.8RjRjt6oMaxWCj["
+      }
+    ]
+  },
+  {
+    "node": "celestial_dragon_monk",
+    "category": [
+      "Warrior",
+      "Dragon",
+      "Light",
+      "Martial Arts"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/celestial_dragon_monk/celestial_dragon_monk_1_cutout.png",
+        "original": "output/original/celestial_dragon_monk/celestial_dragon_monk_1.png",
+        "width": 874,
+        "height": 974,
+        "blurhash": "UfOf}jxu_Nxu-pRitRof_4f5IUozRkf6oMay"
+      }
+    ]
+  },
+  {
+    "node": "crystal_scarab_guardian",
+    "category": [
+      "Insect",
+      "Earth",
+      "Ancient Egypt",
+      "Guardian"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/crystal_scarab_guardian/crystal_scarab_guardian_1_cutout.png",
+        "original": "output/original/crystal_scarab_guardian/crystal_scarab_guardian_1.png",
+        "width": 1000,
+        "height": 924,
+        "blurhash": "UlM@fmof.TofxuazIqj@~pj[IUjst7j[%Lj["
+      }
+    ]
+  },
+  {
+    "node": "rune_dwarf_berserker",
+    "category": [
+      "Warrior",
+      "Earth",
+      "Viking",
+      "Fire"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/rune_dwarf_berserker/rune_dwarf_berserker_1_cutout.png",
+        "original": "output/original/rune_dwarf_berserker/rune_dwarf_berserker_1.png",
+        "width": 748,
+        "height": 943,
+        "blurhash": "TxNwK5xu~q%2a|WB.8azIUayt8xu"
+      }
+    ]
+  },
+  {
+    "node": "ember_fox_spirit",
+    "category": [
+      "Beast",
+      "Fire",
+      "Japanese",
+      "Spirit"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/ember_fox_spirit/ember_fox_spirit_1_cutout.png",
+        "original": "output/original/ember_fox_spirit/ember_fox_spirit_1.png",
+        "width": 839,
+        "height": 852,
+        "blurhash": "UoNTLCtR?boL%2kCWVae_NazRjj[bboeofbH"
+      }
+    ]
+  },
+  {
+    "node": "abyss_angler_horror",
+    "category": [
+      "Fish",
+      "Water",
+      "Horror",
+      "Ocean"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/abyss_angler_horror/abyss_angler_horror_1_cutout.png",
+        "original": "output/original/abyss_angler_horror/abyss_angler_horror_1.png",
+        "width": 967,
+        "height": 829,
+        "blurhash": "LxMRA8kp_MX6x]ofNGWB~WnPRPn+"
+      }
+    ]
+  },
+  {
+    "node": "gravity_orb_sorcerer",
+    "category": [
+      "Spellcaster",
+      "Psychic",
+      "Dark",
+      "Cosmic"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/gravity_orb_sorcerer/gravity_orb_sorcerer_1_cutout.png",
+        "original": "output/original/gravity_orb_sorcerer/gravity_orb_sorcerer_1.png",
+        "width": 862,
+        "height": 890,
+        "blurhash": "UrMaCfxu~qf7xckBazay_3ofIVfiIUj]Rjof"
+      }
+    ]
+  },
+  {
+    "node": "thorn_rose_witch",
+    "category": [
+      "Plant",
+      "Spellcaster",
+      "Dark",
+      "Elegant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/thorn_rose_witch/thorn_rose_witch_1_cutout.png",
+        "original": "output/original/thorn_rose_witch/thorn_rose_witch_1.png",
+        "width": 744,
+        "height": 882,
+        "blurhash": "TwM%.ofj~q?bazoL.7ofM{IUj[WV"
+      }
+    ]
+  },
+  {
+    "node": "aurora_sky_whale",
+    "category": [
+      "Aqua",
+      "Light",
+      "Giant",
+      "Cosmic"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/aurora_sky_whale/aurora_sky_whale_1_cutout.png",
+        "original": "output/original/aurora_sky_whale/aurora_sky_whale_1.png",
+        "width": 869,
+        "height": 758,
+        "blurhash": "LqOgEE%M-;j[Rkt7M{Rj~pWVD%t7"
+      }
+    ]
+  },
+  {
+    "node": "obsidian_minotaur_warlord",
+    "category": [
+      "Beast-Warrior",
+      "Dark",
+      "Earth",
+      "Giant"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/obsidian_minotaur_warlord/obsidian_minotaur_warlord_1_cutout.png",
+        "original": "output/original/obsidian_minotaur_warlord/obsidian_minotaur_warlord_1.png",
+        "width": 955,
+        "height": 1009,
+        "blurhash": "UnM%[%Rj~qxuaet7t7t7~qoLIURj%MM{t7j["
+      }
+    ]
+  },
+  {
+    "node": "radiant_prism_knight",
+    "category": [
+      "Warrior",
+      "Light",
+      "Crystal",
+      "Holy"
+    ],
+    "images": [
+      {
+        "file": "output/cutout/radiant_prism_knight/radiant_prism_knight_1_cutout.png",
+        "original": "output/original/radiant_prism_knight/radiant_prism_knight_1.png",
+        "width": 924,
+        "height": 997,
+        "blurhash": "UiOg7=o]_Nad%KR$M{WB_MRjITRkIVM{ocoL"
+      }
+    ]
+  }
+]
