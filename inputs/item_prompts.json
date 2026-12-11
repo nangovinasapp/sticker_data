@@ -1,0 +1,202 @@
+[
+  {
+    "node": "seraph_feather_wings",
+    "category": [
+      "Wings",
+      "Light",
+      "Holy",
+      "Legendary"
+    ],
+    "prompt": "Create ONE pair of large angelic wings with layered white and pale-gold feathers, softly glowing tips and golden ornamental bands at the base, spread wide and perfectly symmetrical, seen from the back as if attached to a back. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "demon_bat_wings",
+    "category": [
+      "Wings",
+      "Dark",
+      "Fiend",
+      "Horror"
+    ],
+    "prompt": "Create ONE pair of huge demonic bat wings with dark crimson leathery membranes, black bone frames ending in sharp spikes and claws, small tears in the membrane, spread wide and perfectly symmetrical, seen from the back. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "crystal_fairy_wings",
+    "category": [
+      "Wings",
+      "Light",
+      "Fairy",
+      "Crystal"
+    ],
+    "prompt": "Create ONE pair of delicate fairy wings shaped like butterfly wings made of translucent violet, teal and pink crystal panels with thin silver veins and tiny sparkles, spread perfectly symmetrical, seen from the back. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure flat orange (#FF8000) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "mechanical_jet_wings",
+    "category": [
+      "Wings",
+      "Machine",
+      "Steampunk",
+      "Wind"
+    ],
+    "prompt": "Create ONE pair of mechanical wings built from riveted brass and steel feather plates, gears at the joints and small jet thrusters with blue flames at the base, spread perfectly symmetrical, seen from the back. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "flame_greatsword",
+    "category": [
+      "Weapon",
+      "Fire",
+      "Sword",
+      "Warrior"
+    ],
+    "prompt": "Create ONE massive two-handed greatsword with a wide dark-steel blade wrapped in roaring orange flames, a molten crack along its center, a black and gold dragon-claw crossguard and a leather-wrapped grip, standing vertically with the blade pointing up. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "frost_rune_katana",
+    "category": [
+      "Weapon",
+      "Ice",
+      "Sword",
+      "Japanese"
+    ],
+    "prompt": "Create ONE elegant katana with a pale ice-blue glowing blade etched with frost runes, a round silver snowflake guard and a black silk-wrapped handle, shown vertically with the blade pointing up. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "dragon_bone_axe",
+    "category": [
+      "Weapon",
+      "Earth",
+      "Beast",
+      "Warrior"
+    ],
+    "prompt": "Create ONE brutal double-headed battle axe carved from ivory dragon bone, with crimson gems set in the heads, leather bindings and a long dark wooden haft, standing vertically. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "thunder_spear",
+    "category": [
+      "Weapon",
+      "Thunder",
+      "Light",
+      "Legendary"
+    ],
+    "prompt": "Create ONE ornate golden spear with a long lightning-bolt-shaped tip crackling with electric-blue sparks, wrapped blue cloth near the head and a polished golden shaft, standing vertically with the tip up. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "arcane_crystal_staff",
+    "category": [
+      "Weapon",
+      "Spellcaster",
+      "Mystic",
+      "Crystal"
+    ],
+    "prompt": "Create ONE tall wizard staff of twisted dark wood with silver filigree, topped by a cage of branches holding a floating glowing sapphire crystal orb, standing vertically. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "starry_wizard_hat",
+    "category": [
+      "Headwear",
+      "Spellcaster",
+      "Cosmic",
+      "Elegant"
+    ],
+    "prompt": "Create ONE tall pointed wizard hat in midnight-blue velvet embroidered with silver stars and constellations, a wide floppy brim, a silver crescent-moon buckle on the band and a slightly bent tip with a small star charm, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "horned_demon_crown",
+    "category": [
+      "Headwear",
+      "Dark",
+      "Royal",
+      "Fiend"
+    ],
+    "prompt": "Create ONE menacing crown of black iron with tall curved demon horns rising from both sides, jagged spikes, glowing blood-red gems and gold trim, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "golden_pharaoh_headdress",
+    "category": [
+      "Headwear",
+      "Earth",
+      "Ancient Egypt",
+      "Royal"
+    ],
+    "prompt": "Create ONE royal pharaoh headdress with gold and lapis-blue striped cloth falling to the shoulders, a golden cobra emblem at the brow and turquoise inlays, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "samurai_kabuto_helmet",
+    "category": [
+      "Headwear",
+      "Warrior",
+      "Japanese",
+      "Fire"
+    ],
+    "prompt": "Create ONE ornate samurai kabuto helmet of crimson lacquered plates with gold edges, large golden crescent horns on the front and a flared neck guard, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "holy_knight_shield",
+    "category": [
+      "Armor",
+      "Light",
+      "Holy",
+      "Warrior"
+    ],
+    "prompt": "Create ONE tall kite shield of white enamel and polished gold with a radiant sun emblem in the center, engraved holy patterns and small sapphire studs around the rim, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "dragon_scale_shield",
+    "category": [
+      "Armor",
+      "Fire",
+      "Dragon",
+      "Warrior"
+    ],
+    "prompt": "Create ONE round battle shield covered in overlapping dark red dragon scales with a snarling dragon head boss in the center and a black iron rim with spikes, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "spiked_shoulder_pauldrons",
+    "category": [
+      "Armor",
+      "Dark",
+      "Warrior",
+      "Fiend"
+    ],
+    "prompt": "Create ONE pair of heavy shoulder pauldrons of black steel with silver trim, layered plates and rows of sharp spikes, placed side by side and mirrored, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "phoenix_feather_cape",
+    "category": [
+      "Accessory",
+      "Fire",
+      "Legendary",
+      "Royal"
+    ],
+    "prompt": "Create ONE long flowing cape made of layered scarlet, orange and gold phoenix feathers with ember-glowing tips and a golden clasp at the collar, spread open and seen from the back, empty with no wearer. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "shadow_tattered_cloak",
+    "category": [
+      "Accessory",
+      "Dark",
+      "Mystery",
+      "Horror"
+    ],
+    "prompt": "Create ONE tattered floating cloak of deep black and purple cloth with ragged torn edges dissolving into wisps of dark smoke and a silver skull clasp at the collar, spread open, empty with no wearer. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "sunstone_amulet",
+    "category": [
+      "Accessory",
+      "Light",
+      "Ancient",
+      "Mystic"
+    ],
+    "prompt": "Create ONE ornate golden amulet with a large glowing amber sunstone in the center, surrounded by engraved rays and small rubies, hanging on a fine gold chain arranged in a loop above it, front view. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key green (#00FF00) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  },
+  {
+    "node": "emerald_vine_gauntlet",
+    "category": [
+      "Armor",
+      "Plant",
+      "Nature",
+      "Earth"
+    ],
+    "prompt": "Create ONE armored gauntlet of dark bronze plates wrapped in living green vines and leaves, with a large glowing emerald set in the back of the hand and thorns along the fingers, front view, empty with no hand inside. It is a standalone equipment piece that will later be attached to a monster character, so show ONLY the item: no character, no body, no hands, no mannequin, no stand or display. Art style: classic late-1990s / early-2000s Japanese trading card game equipment illustration, painterly digital artwork with airbrushed gradients and hand-painted textures, dark-fantasy mood, bold readable silhouette, strong rim lighting and glowing magical accents, deep shadows, saturated rich colors, intricate ornamental details, semi-realistic. Format: the single item centered and fully visible with some empty margin around it, shown straight on with no perspective tilt. Its own painted edge sits directly on the background: NO outline, NO white border, NO sticker border. Background: perfectly flat, uniform, solid pure chroma-key magenta (#FF00FF) filling the entire image edge to edge - one single flat color, no gradient, no texture, no pattern, no scenery, no floor, no cast shadow, no vignette, no glow or light spill on the background, no checkerboard. Do not use this background color anywhere on the item. NOT photorealistic, NOT 3D render. ONE ITEM ONLY, no text, no frame, no extra objects, no sticker sheet."
+  }
+]

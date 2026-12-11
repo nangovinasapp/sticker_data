@@ -1,0 +1,342 @@
+[
+  {
+    "node": "seraph_feather_wings",
+    "category": [
+      "Wings",
+      "Light",
+      "Holy",
+      "Legendary"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/seraph_feather_wings/seraph_feather_wings_1_cutout.png",
+        "width": 1005,
+        "height": 961,
+        "blurhash": "UlQJGuofs%oea_a#ofj[_Nj[D%fRt7fRRPay"
+      }
+    ]
+  },
+  {
+    "node": "demon_bat_wings",
+    "category": [
+      "Wings",
+      "Dark",
+      "Fiend",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/demon_bat_wings/demon_bat_wings_1_cutout.png",
+        "width": 994,
+        "height": 781,
+        "blurhash": "L$NK3Sofaxj[IUayt7f6~qj[ofj["
+      }
+    ]
+  },
+  {
+    "node": "crystal_fairy_wings",
+    "category": [
+      "Wings",
+      "Light",
+      "Fairy",
+      "Crystal"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/crystal_fairy_wings/crystal_fairy_wings_1_cutout.png",
+        "width": 947,
+        "height": 855,
+        "blurhash": "UVO3|Zof-qofIVayD%ay~qj[4Uayt7jtoyj["
+      }
+    ]
+  },
+  {
+    "node": "mechanical_jet_wings",
+    "category": [
+      "Wings",
+      "Machine",
+      "Steampunk",
+      "Wind"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/mechanical_jet_wings/mechanical_jet_wings_1_cutout.png",
+        "width": 1011,
+        "height": 977,
+        "blurhash": "UpO40YofxaoeMxayD%ax~qj[Mxj[xvfQ%Mj["
+      }
+    ]
+  },
+  {
+    "node": "flame_greatsword",
+    "category": [
+      "Weapon",
+      "Fire",
+      "Sword",
+      "Warrior"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/flame_greatsword/flame_greatsword_1_cutout.png",
+        "width": 537,
+        "height": 1015,
+        "blurhash": "SiQ]i|8^VrV?yDx]X8W="
+      }
+    ]
+  },
+  {
+    "node": "frost_rune_katana",
+    "category": [
+      "Weapon",
+      "Ice",
+      "Sword",
+      "Japanese"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/frost_rune_katana/frost_rune_katana_1_cutout.png",
+        "width": 473,
+        "height": 1000,
+        "blurhash": "SQRpOO0etlbvxGxaoMV["
+      }
+    ]
+  },
+  {
+    "node": "dragon_bone_axe",
+    "category": [
+      "Weapon",
+      "Earth",
+      "Beast",
+      "Warrior"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/dragon_bone_axe/dragon_bone_axe_1_cutout.png",
+        "width": 618,
+        "height": 998,
+        "blurhash": "SKRMVj8_4mITMwWA?vxu"
+      }
+    ]
+  },
+  {
+    "node": "thunder_spear",
+    "category": [
+      "Weapon",
+      "Thunder",
+      "Light",
+      "Legendary"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/thunder_spear/thunder_spear_1_cutout.png",
+        "width": 471,
+        "height": 1015,
+        "blurhash": "SNR{#=4ToyR%%Mxu-;xv"
+      }
+    ]
+  },
+  {
+    "node": "arcane_crystal_staff",
+    "category": [
+      "Weapon",
+      "Spellcaster",
+      "Mystic",
+      "Crystal"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/arcane_crystal_staff/arcane_crystal_staff_1_cutout.png",
+        "width": 569,
+        "height": 1004,
+        "blurhash": "SSQmI.019ZE1RjWV?axu"
+      }
+    ]
+  },
+  {
+    "node": "starry_wizard_hat",
+    "category": [
+      "Headwear",
+      "Spellcaster",
+      "Cosmic",
+      "Elegant"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/starry_wizard_hat/starry_wizard_hat_1_cutout.png",
+        "width": 897,
+        "height": 760,
+        "blurhash": "L*M@r~t7~qaf?at7t6M{xuoLM{WB"
+      }
+    ]
+  },
+  {
+    "node": "horned_demon_crown",
+    "category": [
+      "Headwear",
+      "Dark",
+      "Royal",
+      "Fiend"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/horned_demon_crown/horned_demon_crown_1_cutout.png",
+        "width": 832,
+        "height": 818,
+        "blurhash": "UhM%[%ofx]of_4fjDiay~qj[t7j[D$ay%May"
+      }
+    ]
+  },
+  {
+    "node": "golden_pharaoh_headdress",
+    "category": [
+      "Headwear",
+      "Earth",
+      "Ancient Egypt",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/golden_pharaoh_headdress/golden_pharaoh_headdress_1_cutout.png",
+        "width": 848,
+        "height": 988,
+        "blurhash": "TrK-XroL_4RPayxu~qj[Wrofj[kC"
+      }
+    ]
+  },
+  {
+    "node": "samurai_kabuto_helmet",
+    "category": [
+      "Headwear",
+      "Warrior",
+      "Japanese",
+      "Fire"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/samurai_kabuto_helmet/samurai_kabuto_helmet_1_cutout.png",
+        "width": 842,
+        "height": 937,
+        "blurhash": "UlN0o2of-;of?aj[kCj[_Nj[DiayD%ayjEay"
+      }
+    ]
+  },
+  {
+    "node": "holy_knight_shield",
+    "category": [
+      "Armor",
+      "Light",
+      "Holy",
+      "Warrior"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/holy_knight_shield/holy_knight_shield_1_cutout.png",
+        "width": 675,
+        "height": 1024,
+        "blurhash": "TmN^J5Mw_4ROocRj-=kDoIbcR+t7"
+      }
+    ]
+  },
+  {
+    "node": "dragon_scale_shield",
+    "category": [
+      "Armor",
+      "Fire",
+      "Dragon",
+      "Warrior"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/dragon_scale_shield/dragon_scale_shield_1_cutout.png",
+        "width": 1023,
+        "height": 1018,
+        "blurhash": "U#L4mOoL~qofj[fQfkfQ~qj[aej[offQoLfQ"
+      }
+    ]
+  },
+  {
+    "node": "spiked_shoulder_pauldrons",
+    "category": [
+      "Armor",
+      "Dark",
+      "Warrior",
+      "Fiend"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/spiked_shoulder_pauldrons/spiked_shoulder_pauldrons_1_cutout.png",
+        "width": 972,
+        "height": 815,
+        "blurhash": "LjJ*#UkCD*azM|ay-;j[~qj[aej["
+      }
+    ]
+  },
+  {
+    "node": "phoenix_feather_cape",
+    "category": [
+      "Accessory",
+      "Fire",
+      "Legendary",
+      "Royal"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/phoenix_feather_cape/phoenix_feather_cape_1_cutout.png",
+        "width": 1024,
+        "height": 901,
+        "blurhash": "UwM?*uj[_Nof%gfjx]j[?vj[Rkj[MxayV@ay"
+      }
+    ]
+  },
+  {
+    "node": "shadow_tattered_cloak",
+    "category": [
+      "Accessory",
+      "Dark",
+      "Mystery",
+      "Horror"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/shadow_tattered_cloak/shadow_tattered_cloak_1_cutout.png",
+        "width": 960,
+        "height": 947,
+        "blurhash": "U*LXPnof_3a|offQ%Mof~qj[aya{M{ayRjay"
+      }
+    ]
+  },
+  {
+    "node": "sunstone_amulet",
+    "category": [
+      "Accessory",
+      "Light",
+      "Ancient",
+      "Mystic"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/sunstone_amulet/sunstone_amulet_1_cutout.png",
+        "width": 757,
+        "height": 927,
+        "blurhash": "TvOy^es.?w.8ofMxx^WYV?Mxf6R,"
+      }
+    ]
+  },
+  {
+    "node": "emerald_vine_gauntlet",
+    "category": [
+      "Armor",
+      "Plant",
+      "Nature",
+      "Earth"
+    ],
+    "images": [
+      {
+        "file": "output/item/cutout/emerald_vine_gauntlet/emerald_vine_gauntlet_1_cutout.png",
+        "width": 608,
+        "height": 979,
+        "blurhash": "SqL;mb00xut7%Mof%Mf6"
+      }
+    ]
+  }
+]

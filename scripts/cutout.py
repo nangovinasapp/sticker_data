@@ -1,14 +1,14 @@
 """Make image backgrounds transparent (for stickers).
 
 Usage:
-    uv run cutout.py output/                     # every PNG/JPG under output/
-    uv run cutout.py my_sticker.png              # one file
-    uv run cutout.py output/ --mode ai           # AI removal (any background)
-    uv run cutout.py output/ --mode white        # simple flood fill of the edge colour
-    uv run cutout.py output/ --no-trim           # keep the original canvas size
+    uv run scripts/cutout.py output/character/                     # every PNG/JPG under output/character/
+    uv run scripts/cutout.py my_sticker.png              # one file
+    uv run scripts/cutout.py output/character/ --mode ai           # AI removal (any background)
+    uv run scripts/cutout.py output/character/ --mode white        # simple flood fill of the edge colour
+    uv run scripts/cutout.py output/character/ --no-trim           # keep the original canvas size
 
 Where results go (originals are never changed):
-  - output/ (has an original/ folder)  -> output/original/... mirrored into output/cutout/...
+  - output/character/ (has an original/ folder)  -> output/character/original/... mirrored into output/character/cutout/...
   - a folder named original/           -> its sibling cutout/ folder
   - anything else                      -> next to the image
   - or choose a folder with --out DIR

@@ -9,7 +9,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/jungle_temple/jungle_temple_1.png",
+        "file": "output/background/jungle_temple/jungle_temple_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TaF6I0oe02%Mj[M{IUj[s:oIj[WX"
@@ -26,7 +26,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/deep_ocean_abyss/deep_ocean_abyss_1.png",
+        "file": "output/background/deep_ocean_abyss/deep_ocean_abyss_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TO7{N}adHq*0aeMxVrkCkWbbkCad"
@@ -43,7 +43,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/coral_reef_lagoon/coral_reef_lagoon_1.png",
+        "file": "output/background/coral_reef_lagoon/coral_reef_lagoon_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TRENqrt68xTyWXRk-:WVD*icoet6"
@@ -60,7 +60,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/volcanic_crater/volcanic_crater_1.png",
+        "file": "output/background/volcanic_crater/volcanic_crater_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TMFq]%s.0f^*xZay57oy%1W;R+M|"
@@ -77,7 +77,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/frozen_glacier_cavern/frozen_glacier_cavern_1.png",
+        "file": "output/background/frozen_glacier_cavern/frozen_glacier_cavern_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TjHMflof8_a#aej[4TWVs.t7j[WB"
@@ -94,7 +94,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/haunted_graveyard/haunted_graveyard_1.png",
+        "file": "output/background/haunted_graveyard/haunted_graveyard_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TPDJS2xu01t8t7RjD*j[t6-:WBM|"
@@ -111,7 +111,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/celestial_sky_sanctuary/celestial_sky_sanctuary_1.png",
+        "file": "output/background/celestial_sky_sanctuary/celestial_sky_sanctuary_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TWNT2Qt64;?afiRk0Mf6R*xsWVRk"
@@ -128,7 +128,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/dark_demon_castle/dark_demon_castle_1.png",
+        "file": "output/background/dark_demon_castle/dark_demon_castle_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TJB{JwNaEMrst6of0fxZ$*kVM|R*"
@@ -145,7 +145,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/floating_sky_islands/floating_sky_islands_1.png",
+        "file": "output/background/floating_sky_islands/floating_sky_islands_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TWKe+bt74oo#R.n#02R-n3%2acSh"
@@ -162,7 +162,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/crystal_cavern/crystal_cavern_1.png",
+        "file": "output/background/crystal_cavern/crystal_cavern_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TXBf;#adD$oLWAWUDzW;t7R%ogog"
@@ -179,7 +179,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/steampunk_factory_city/steampunk_factory_city_1.png",
+        "file": "output/background/steampunk_factory_city/steampunk_factory_city_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TWIpq]jt0g-UWVj[0gay%1SNf6WB"
@@ -196,7 +196,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/cherry_blossom_shrine/cherry_blossom_shrine_1.png",
+        "file": "output/background/cherry_blossom_shrine/cherry_blossom_shrine_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TNDlTlkC0K%4ayWA56ni-ot5s:WB"
@@ -213,7 +213,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/storm_plains/storm_plains_1.png",
+        "file": "output/background/storm_plains/storm_plains_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TI8#KRofMytTflj=4TWWxtNEkBae"
@@ -230,7 +230,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/enchanted_forest/enchanted_forest_1.png",
+        "file": "output/background/enchanted_forest/enchanted_forest_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TMBM}csl4of-oMoJ0KW?-pn~WXR*"
@@ -247,7 +247,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/cosmic_void_rift/cosmic_void_rift_1.png",
+        "file": "output/background/cosmic_void_rift/cosmic_void_rift_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TRBDN+t8D#RiWAkC9DWAxvxvkDWA"
@@ -264,7 +264,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/desert_pharaoh_tomb/desert_pharaoh_tomb_1.png",
+        "file": "output/background/desert_pharaoh_tomb/desert_pharaoh_tomb_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TVNcG+WD0L?^oeVs9cWVS4$yRkRk"
@@ -281,7 +281,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/neon_cyber_city/neon_cyber_city_1.png",
+        "file": "output/background/neon_cyber_city/neon_cyber_city_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TUA1SUkWISe;kCWADgRitRogV@so"
@@ -298,7 +298,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/thunder_mountain_peaks/thunder_mountain_peaks_1.png",
+        "file": "output/background/thunder_mountain_peaks/thunder_mountain_peaks_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TC7UJBoI9E%3oMRj4mog-;E0a#%2"
@@ -315,7 +315,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/swamp_of_shadows/swamp_of_shadows_1.png",
+        "file": "output/background/swamp_of_shadows/swamp_of_shadows_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TKCGxnay4U%Mj[WA4Uof%LWBWBWB"
@@ -332,7 +332,7 @@
     ],
     "images": [
       {
-        "file": "output_backgrounds/dragon_lair_treasure/dragon_lair_treasure_1.png",
+        "file": "output/background/dragon_lair_treasure/dragon_lair_treasure_1.png",
         "width": 896,
         "height": 1200,
         "blurhash": "TMC60-WC9bS4azjs0goe%1sSj[j["

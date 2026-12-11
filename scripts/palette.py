@@ -3,24 +3,24 @@
 1) extract: turn cutouts into an indexed image (a small colour table + a map of
    which table entry each pixel uses), and group the table into colour families.
 
-    uv run palette.py extract output/                 # every image in output/cutout
-    uv run palette.py extract some_cutout.png --colors 64 --groups 5
+    uv run scripts/palette.py extract output/character/                 # every image in output/character/cutout
+    uv run scripts/palette.py extract some_cutout.png --colors 64 --groups 5
 
-   For each image this writes, in output/palette/<node>/:
+   For each image this writes, in output/character/palette/<node>/:
      <name>_indexed.png   the indexed image (real 8-bit palette PNG)
      <name>_palette.json  the colour table and the colour families - edit this
      <name>_swatch.png    picture of the families so you can see which is which
 
 2) apply: recolour from the (edited) palette file.
 
-    uv run palette.py apply output/palette/x/x_1_palette.json --name gold
-    uv run palette.py apply x_1_palette.json --set 1:hue=45 --set 2:sat=1.3 --name gold
+    uv run scripts/palette.py apply output/character/palette/x/x_1_palette.json --name gold
+    uv run scripts/palette.py apply x_1_palette.json --set 1:hue=45 --set 2:sat=1.3 --name gold
 
-   Result: output/recolor/<node>/<name>_<variant>.png (transparent, same size as the cutout)
+   Result: output/character/recolor/<node>/<name>_<variant>.png (transparent, same size as the cutout)
 
 3) variants: quick colour variants by rotating every colour family's hue.
 
-    uv run palette.py variants x_1_palette.json --shifts 60,120,180,240,300
+    uv run scripts/palette.py variants x_1_palette.json --shifts 60,120,180,240,300
 
 How to edit (in the JSON "groups", or with --set GROUP:key=value):
     hue    = 210    move the family so its average hue becomes 210 degrees
@@ -47,7 +47,7 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageDraw
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent  # project root (scripts live in scripts/)
 IMAGE_EXTS = {".png", ".webp"}
 HUE_NAMES = [(15, "red"), (45, "orange"), (70, "yellow"), (160, "green"), (195, "cyan"),
              (255, "blue"), (290, "purple"), (335, "magenta"), (361, "red")]
@@ -74,7 +74,7 @@ def is_neutral(h: float, l: float, s: float) -> bool:
 
 
 def out_dirs(src: Path) -> tuple[Path, str]:
-    """output/cutout/<node>/<file> -> (output/palette/<node>, stem without _cutout)."""
+    """output/character/cutout/<node>/<file> -> (output/character/palette/<node>, stem without _cutout)."""
     stem = src.stem[:-7] if src.stem.endswith("_cutout") else src.stem
     parts = src.resolve().parts
     if "cutout" in parts:
@@ -220,7 +220,7 @@ def extract(src: Path, colors: int, groups: int, dither: bool, redo: bool,
         "indexed": f"{stem}_indexed.png",
         "transparent_index": t_index,
         "how_to": "Edit 'groups' (hue, shift, sat, light; tint for group 0) or a colour's "
-                  "'new_hex', then: uv run palette.py apply <this file> --name <variant>",
+                  "'new_hex', then: uv run scripts/palette.py apply <this file> --name <variant>",
         "groups": group_list,
         "colors": [{"index": i, "hex": hex_of(palette[i]), "group": int(group_of[i]),
                     "pixels": int(counts[i]), "new_hex": None} for i in range(n) if used[i]],
@@ -343,7 +343,7 @@ def main() -> None:
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     e = sub.add_parser("extract", help="make indexed image + editable palette")
-    e.add_argument("paths", nargs="+", type=Path, help="cutout images or folders (output/ works)")
+    e.add_argument("paths", nargs="+", type=Path, help="cutout images or folders (output/character/ works)")
     e.add_argument("--colors", type=int, default=128, help="size of the colour table (16-255)")
     e.add_argument("--groups", type=int, default=6, help="number of colour families (besides neutrals)")
     e.add_argument("--merge", type=float, default=30,
@@ -385,7 +385,7 @@ def main() -> None:
 
     pals = find_palettes(args.palettes)
     if not pals:
-        sys.exit("No *_palette.json found. Run `uv run palette.py extract output/` first.")
+        sys.exit("No *_palette.json found. Run `uv run scripts/palette.py extract output/character/` first.")
     for pf in pals:
         data = json.loads(pf.read_text(encoding="utf-8"))
         if args.cmd == "apply":

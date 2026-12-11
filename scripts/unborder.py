@@ -1,13 +1,13 @@
 """Remove the white die-cut sticker outline from cutouts.
 
 Usage:
-    uv run unborder.py output/                      # every cutout in output/cutout
-    uv run unborder.py some_cutout.png              # one file
-    uv run unborder.py output/ --strength 1.5       # peel a bit deeper
-    uv run unborder.py output/ --redo               # overwrite existing results
+    uv run scripts/unborder.py output/character/                      # every cutout in output/character/cutout
+    uv run scripts/unborder.py some_cutout.png              # one file
+    uv run scripts/unborder.py output/character/ --strength 1.5       # peel a bit deeper
+    uv run scripts/unborder.py output/character/ --redo               # overwrite existing results
 
 Results (cutouts are never changed):
-    output/cutout/<node>/<node>_1_cutout.png  ->  output/noborder/<node>/<node>_1.png
+    output/character/cutout/<node>/<node>_1_cutout.png  ->  output/character/noborder/<node>/<node>_1.png
 
 How it works: it finds white / near-white pixels that are connected to the
 transparent outside, measures how thick that white band is, and removes only
@@ -18,7 +18,7 @@ taken out of the edge pixels.
 Flat sticker-white patches that touch the edge (e.g. fill between wings and
 legs) are removed too. If a very white creature loses a bit of its own white
 at the edge, redo it with --gentle, which keeps those patches:
-    uv run unborder.py output/cutout/crystal_unicorn_paladin --gentle --redo
+    uv run scripts/unborder.py output/character/cutout/crystal_unicorn_paladin --gentle --redo
 """
 
 from __future__ import annotations
@@ -54,9 +54,15 @@ def remove_border(img: Image.Image, strength: float = 1.0, white_min: int = 170,
     if not band.any():
         return img, 0.0
 
+    # Is there an outline at all? With a sticker outline almost the whole outer
+    # edge is white; without one (newer prompts) only a few white bits touch it.
+    dist = ndimage.distance_transform_edt(~outside)
+    edge_ring = (dist >= 2) & (dist < 5)
+    if edge_ring.any() and band[edge_ring].mean() < 0.5:
+        return img, 0.0
+
     # How thick is the outline? Walk inward ring by ring (1 px each) from the
     # outside; the outline ends where less than half of a ring is still white.
-    dist = ndimage.distance_transform_edt(~outside)
     thickness = 0.0
     for r in range(1, 120):
         ring = (dist >= r) & (dist < r + 1)
@@ -65,6 +71,8 @@ def remove_border(img: Image.Image, strength: float = 1.0, white_min: int = 170,
             thickness = float(r)
             break
     thickness = min(max(thickness, 2.0), 100.0)
+    if thickness < 8 or thickness >= 45:  # real sticker outlines measure ~15-25 px
+        return img, 0.0
 
     reach = thickness * strength + 2
     remove = band & (dist <= reach)
@@ -203,7 +211,7 @@ def collect(paths: list[Path]) -> list[Path]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description="Remove the white sticker outline from cutouts")
-    ap.add_argument("paths", nargs="+", type=Path, help="cutout images or folders (output/ works)")
+    ap.add_argument("paths", nargs="+", type=Path, help="cutout images or folders (output/character/ works)")
     ap.add_argument("--strength", type=float, default=1.0,
                     help="how deep to peel relative to the measured outline (default 1.0)")
     ap.add_argument("--padding", type=int, default=12, help="transparent margin kept around it")
@@ -231,7 +239,7 @@ def main() -> None:
             continue
         dst.parent.mkdir(parents=True, exist_ok=True)
         out.save(dst)
-        note = f"outline ~{thick:.0f}px removed" if thick else "no white outline found, copied"
+        note = f"outline ~{thick:.0f}px removed" if thick else "no outline found, copied as is"
         print(f"  ok   {dst}  ({note})")
 
 

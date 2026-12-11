@@ -2,29 +2,29 @@
 generated image files with their size and a BlurHash (https://blurha.sh) each.
 
 Usage:
-    uv run export.py                       # -> export/stickers.json + export/backgrounds.json
-    uv run export.py --only stickers       # just one of them
-    uv run export.py --bg "#000000"        # colour behind transparent stickers for the hash
-    uv run export.py --include-empty       # keep nodes that have no images yet
+    uv run scripts/export.py                       # -> catalog/stickers.json, backgrounds.json, items.json
+    uv run scripts/export.py --only stickers       # just one of them
+    uv run scripts/export.py --bg "#000000"        # colour behind transparent stickers for the hash
+    uv run scripts/export.py --include-empty       # keep nodes that have no images yet
 
 Output item (stickers):
     {
       "node": "red_yellow_dragon",
       "category": ["Dragon", "Fire", "Light", "Legendary"],
       "images": [
-        {"file": "output/noborder/red_yellow_dragon/red_yellow_dragon_1.png",
-         "original": "output/original/red_yellow_dragon/red_yellow_dragon_1.png",
+        {"file": "output/character/noborder/red_yellow_dragon/red_yellow_dragon_1.png",
          "width": 911, "height": 965, "blurhash": "LVC%j1Ip4V-o_1IpIV%Ki_NHkWxs"}
       ]
     }
 For stickers, "file" is the best transparent version that exists:
-output/noborder (outline removed by unborder.py) > output/cutout > the original.
---with-border uses output/cutout even when a noborder version exists.
-Backgrounds are the same without "original". Every field from the input except
+output/character/noborder (outline removed by unborder.py) > output/character/cutout > the original.
+--with-border uses output/character/cutout even when a noborder version exists.
+Only files that are pushed to git are referenced (originals and cutouts with
+the outline stay local), so another repo can load every "file" path. Every field from the input except
 "prompt" is kept (e.g. "aspect"). Paths are relative to this project folder.
 
 BlurHash can't store transparency, so transparent stickers are hashed on top of
---bg (default white). Hashes are cached in export/.blurhash_cache.json, so
+--bg (default white). Hashes are cached in catalog/.blurhash_cache.json, so
 re-running is fast; only new or changed images are hashed again.
 """
 
@@ -41,12 +41,13 @@ from PIL import Image
 
 from generate import read_nodes
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parent.parent  # project root (scripts live in scripts/)
 IMAGE_EXTS = {".png", ".jpg", ".jpeg", ".webp"}
 EXPORTS = {
     # name: (input json, output folder, layout)
-    "stickers": ("prompts.json", "output", "split"),          # output/original + output/cutout
-    "backgrounds": ("backgrounds.json", "output_backgrounds", "flat"),  # output_backgrounds/<node>
+    "stickers": ("inputs/character_prompts.json", "output/character", "split"),  # original/ cutout/ noborder/
+    "backgrounds": ("inputs/background_prompts.json", "output/background", "flat"),  # <node>/<node>_1.png
+    "items": ("inputs/item_prompts.json", "output/item", "split"),                   # original/ cutout/
 }
 
 
@@ -114,13 +115,18 @@ def rel(p: Path) -> str:
 def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool,
                with_border: bool = False) -> None:
     input_name, out_folder, layout = EXPORTS[name]
-    input_path = HERE / input_name
+    export_config(name, HERE / input_name, HERE / out_folder, layout, hasher, out_dir,
+                  include_empty, with_border)
+
+
+def export_config(name: str, input_path: Path, root: Path, layout: str, hasher: Hasher,
+                  out_dir: Path, include_empty: bool = False, with_border: bool = False) -> None:
+    """Write <out_dir>/<name>.json for one input config (also used by generate.py)."""
     if not input_path.exists():
-        print(f"{name}: {input_name} not found, skipped")
+        print(f"{name}: {input_path.name} not found, skipped")
         return
     raw = json.loads(input_path.read_text(encoding="utf-8"))
     nodes = read_nodes(input_path)  # validates the file the same way generate.py does
-    root = HERE / out_folder
 
     items, total_images, empty = [], 0, 0
     for item_raw, node in zip(raw, nodes):
@@ -131,7 +137,7 @@ def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool,
                 nob = root / "noborder" / folder / f"{orig.stem}.png"
                 cut = root / "cutout" / folder / f"{orig.stem}_cutout.png"
                 shown = next((f for f in ([cut] if with_border else [nob, cut]) if f.exists()), orig)
-                images.append({"file": rel(shown), "original": rel(orig), **hasher.info(shown)})
+                images.append({"file": rel(shown), **hasher.info(shown)})
         else:
             for img in numbered_images(root / folder, folder):
                 images.append({"file": rel(img), **hasher.info(img)})
@@ -156,13 +162,13 @@ def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool,
 def main() -> None:
     ap = argparse.ArgumentParser(description="Export app JSON with BlurHash, without prompts")
     ap.add_argument("--only", choices=list(EXPORTS), help="export just one config")
-    ap.add_argument("--out", default=str(HERE / "export"), help="folder for the exported JSON")
+    ap.add_argument("--out", default=str(HERE / "catalog"), help="folder for the exported JSON")
     ap.add_argument("--components", type=int, default=4,
                     help="BlurHash detail on the longer side (1-9, default 4)")
     ap.add_argument("--bg", default="#ffffff",
                     help="colour behind transparent stickers when hashing (default white)")
     ap.add_argument("--with-border", action="store_true",
-                    help="stickers: use output/cutout (with outline) instead of output/noborder")
+                    help="stickers: use output/character/cutout (with outline) instead of output/character/noborder")
     ap.add_argument("--include-empty", action="store_true",
                     help="also export nodes that have no images yet (images: [])")
     args = ap.parse_args()

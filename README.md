@@ -4,6 +4,196 @@ Generates images through **your own Google Flow account** using the unofficial
 [gflow-cli](https://pypi.org/project/gflow-cli/). Image generation uses your
 daily Flow quota, not credits.
 
+## Project layout
+
+```
+inputs/     <type>_prompts.json   what to generate (character, background, item)
+scripts/    all Python scripts    run them from the project folder: uv run scripts/<name>.py ...
+state/      <type>_prompts.done.json   which nodes are already generated (local only, not in git)
+output/     character/ background/ item/   generated images
+catalog/     stickers.json backgrounds.json items.json   data for other repos
+```
+
+## Using the data from another repo
+
+This repo (`git@github.com:nangovinasapp/sticker_data.git`, branch `main`) is the
+data source. Another project only needs two things from it: the **JSON files in
+`catalog/`** and the **image files they point to**. Everything else (scripts,
+prompts, `.done.json`) is for producing the data.
+
+### What's in the repo for you
+
+| JSON | Contents | Images it points to |
+|---|---|---|
+| `catalog/stickers.json` | characters / monsters | `output/character/noborder/<node>/<node>_N.png` - transparent PNG, no outline |
+| `catalog/backgrounds.json` | card backgrounds | `output/background/<node>/<node>_N.png` - full image, 3:4 portrait (896x1200) |
+| `catalog/items.json` | wings, weapons, hats, armor ... | `output/item/cutout/<node>/<node>_N_cutout.png` - transparent PNG |
+
+Original renders (green-screen) and cutouts with the white outline are **not**
+pushed; the JSON never points at them.
+
+### JSON format (all three files)
+
+A list of nodes. Each node:
+
+```json
+{
+  "node": "obsidian_magma_dragon",
+  "category": ["Dragon", "Fire", "Volcanic", "Dark"],
+  "images": [
+    {
+      "file": "output/character/noborder/obsidian_magma_dragon/obsidian_magma_dragon_1.png",
+      "width": 847,
+      "height": 760,
+      "blurhash": "UcM%+e%M.8s:MwaeRjxa_Nt7f+o0x^t7tRRj"
+    }
+  ]
+}
+```
+
+| Field | Type | Meaning |
+|---|---|---|
+| `node` | string | Unique id within its file (snake_case). Stable - use it as your key. |
+| `category` | string[] (0-4) | Tags for grouping, e.g. type (`Dragon`), element (`Fire`), theme (`Royal`). |
+| `images` | object[] | One or more versions of the node, in order `_1`, `_2`, ... Nodes without images are left out. |
+| `images[].file` | string | Path **relative to the repo root**. |
+| `images[].width` / `height` | int | Pixel size, so you can reserve space before loading. |
+| `images[].blurhash` | string | [BlurHash](https://blurha.sh) placeholder; decode it to show a blurred preview while the image loads. Transparent images were hashed on white. |
+| `aspect` | string, optional | Only if set in the input (e.g. `"1:1"`). |
+
+Prompts are never exported.
+
+### Option A - git submodule (recommended: versioned, works offline)
+
+```bash
+# in the other repo
+git submodule add git@github.com:nangovinasapp/sticker_data.git data/stickers
+git commit -m "add sticker data"
+
+# later, to get the newest data
+git submodule update --remote data/stickers
+git commit -am "update sticker data"
+```
+
+Then read `data/stickers/catalog/stickers.json` and join each `file` onto `data/stickers/`.
+Fresh clones of the other repo need `git clone --recurse-submodules` (or
+`git submodule update --init`).
+
+To download only what's needed (skips scripts and inputs):
+
+```bash
+git clone --filter=blob:none --sparse git@github.com:nangovinasapp/sticker_data.git
+cd sticker_data
+git sparse-checkout set export output/character/noborder output/background output/item/cutout
+```
+
+### Option B - load over HTTP (no clone)
+
+Every path becomes a URL by prefixing it:
+
+```
+https://raw.githubusercontent.com/nangovinasapp/sticker_data/main/<path>
+```
+
+e.g. `https://raw.githubusercontent.com/nangovinasapp/sticker_data/main/catalog/stickers.json`.
+Replace `main` with a commit SHA or tag to pin a version (recommended for
+production, so new data doesn't change under you).
+
+- **Public repo:** works directly. A CDN alternative with caching:
+  `https://cdn.jsdelivr.net/gh/nangovinasapp/sticker_data@main/<path>`.
+- **Private repo:** raw URLs need a token
+  (`Authorization: Bearer <github token with read access>`); don't ship that token
+  in a client app - fetch on your server/build step instead, or use Option A.
+
+### Example: TypeScript
+
+```ts
+type DataImage = { file: string; width: number; height: number; blurhash: string };
+type DataNode = { node: string; category: string[]; images: DataImage[]; aspect?: string };
+
+const BASE = "https://raw.githubusercontent.com/nangovinasapp/sticker_data/main/";
+
+async function load(kind: "stickers" | "backgrounds" | "items"): Promise<DataNode[]> {
+  const res = await fetch(`${BASE}catalog/${kind}.json`);
+  return res.json();
+}
+
+const stickers = await load("stickers");
+const fire = stickers.filter(s => s.category.includes("Fire"));
+const url = BASE + fire[0].images[0].file;          // image URL
+const placeholder = fire[0].images[0].blurhash;      // decode with the `blurhash` npm package
+```
+
+BlurHash decoders: `blurhash` / `react-blurhash` (web, React), `react-native-blurhash`,
+`flutter_blurhash` (Flutter), `blurhash-python` (Python), plus Swift/Kotlin libraries
+listed on https://blurha.sh.
+
+### Example: Python (submodule or local clone)
+
+```python
+import json
+from pathlib import Path
+
+ROOT = Path("data/stickers")                       # where the repo is checked out
+stickers = json.loads((ROOT / "catalog/stickers.json").read_text())
+for s in stickers:
+    img = s["images"][0]
+    print(s["node"], s["category"], ROOT / img["file"], img["width"], img["height"])
+```
+
+### For whoever updates the data
+
+Run the pipeline, then commit `catalog/` together with the image folders, so the
+JSON and the files always match:
+
+```bash
+uv run scripts/create_data.py all        # generate what's new, cut out, refresh catalog/*.json
+git add export output inputs
+git commit -m "data: <what changed>"
+git push
+```
+
+## One command (everything)
+
+```bash
+uv run scripts/create_data.py character    # inputs/character_prompts.json  -> generate, cutout, noborder -> catalog/stickers.json
+uv run scripts/create_data.py background   # inputs/background_prompts.json -> generate -> catalog/backgrounds.json
+uv run scripts/create_data.py item         # inputs/item_prompts.json       -> generate, cutout -> catalog/items.json
+uv run scripts/create_data.py all          # all three, one after another (with a pause between them)
+```
+
+Any option can follow the type, e.g. `uv run scripts/create_data.py character -n 2 --only obsidian_magma_dragon`
+or `uv run scripts/create_data.py item --redo`. `uv run scripts/create_data.py character --help` lists them all.
+Per-type settings (input file, output folder, aspect, steps) are in the `TYPES` block at the
+top of `scripts/create_data.py`; add a block there plus `inputs/<type>_prompts.json` for a new type.
+The older commands (`scripts/generate.py`, `scripts/backgrounds.py`, `scripts/items.py`) still work and do the same.
+
+Everything generated lives under `output/`, one folder per type:
+
+```
+output/
+├── character/   original/  cutout/  noborder/   (+ palette/ recolor/ from scripts/palette.py)
+├── background/  <node>/<node>_1.png
+└── item/        original/  cutout/
+```
+
+Each run does all steps, in order, and only what's missing:
+
+1. Generates images for new or changed nodes in `inputs/character_prompts.json` (paced, resumable).
+2. Makes the transparent cutout: `output/character/cutout/<node>/<node>_N_cutout.png`.
+3. Makes the borderless version: `output/character/noborder/<node>/<node>_N.png` (removes
+   the white outline from older stickers; newer stickers have no outline and are
+   copied as is).
+4. Refreshes `catalog/stickers.json` (no prompts, BlurHash, `file` -> noborder).
+
+Steps 2-4 also catch up on images made earlier, so running the same command
+with nothing new to generate just fills in anything missing and refreshes the export.
+
+Useful flags: `-n 2` (images per node), `--only NODE`, `--redo`,
+`--gentle` (noborder for very white creatures), `--no-noborder`, `--no-export`.
+The separate scripts (`scripts/cutout.py`, `scripts/unborder.py`, `scripts/export.py`) still work for
+redoing one step, e.g. `uv run scripts/unborder.py output/character/ --redo`.
+
 ## One-time setup
 
 ```bash
@@ -19,7 +209,7 @@ uv run gflow doctor                        # optional: check everything works
 
 ## Use
 
-1. Put your prompts in `prompts.json`:
+1. Put your prompts in `inputs/character_prompts.json`:
 
 ```json
 [
@@ -34,21 +224,21 @@ doesn't change the image or the output folders.
 2. Run:
 
 ```bash
-uv run generate.py                              # defaults: nano2, 1:1, 1 image each
-uv run generate.py --model nano2-lite --aspect 16:9 -n 4
-uv run generate.py --only red_dragon            # just one (or more) nodes
-uv run generate.py --headed                     # watch the browser while it works
+uv run scripts/generate.py                              # defaults: nano2, 1:1, 1 image each
+uv run scripts/generate.py --model nano2-lite --aspect 16:9 -n 4
+uv run scripts/generate.py --only red_dragon            # just one (or more) nodes
+uv run scripts/generate.py --headed                     # watch the browser while it works
 ```
 
 Results, one folder per node:
 
 ```
-output/original/red_dragon/red_dragon_1.png, red_dragon_2.png ...
-output/cutout/red_dragon/red_dragon_1_cutout.png ...   (transparent)
+output/character/original/red_dragon/red_dragon_1.png, red_dragon_2.png ...
+output/character/cutout/red_dragon/red_dragon_1_cutout.png ...   (transparent)
 ```
 
 - Running a node again continues the numbering (`_3`, `_4`, ...); nothing is overwritten.
-- Finished nodes are saved in `done.json` and skipped next time, so when the
+- Finished nodes are saved in `state/character_prompts.done.json` and skipped next time, so when the
   daily quota runs out just run it again later. `--redo` ignores it; changing a
   node's prompt also makes it run again.
 - Node names become folder/file names: characters other than letters, digits,
@@ -65,7 +255,7 @@ output/cutout/red_dragon/red_dragon_1_cutout.png ...   (transparent)
 Google's bot check flagged gflow's browser profile (not a ban, nothing charged).
 The script stops right away. Wait 30-60 minutes, then run the same command again;
 finished nodes are skipped. Using Flow normally in a browser meanwhile helps.
-- Run log: `output/log.txt`.
+- Run log: `output/<type>/log.txt`.
 
 Models: `nano2` = Nano Banana 2.1 (default), `nano2-lite` = Nano Banana 2 Lite.
 Nano Banana 3 isn't supported by gflow-cli yet; check later with `uv lock --upgrade && uv sync`.
@@ -73,61 +263,82 @@ Nano Banana 3 isn't supported by gflow-cli yet; check later with `uv lock --upgr
 ## Card backgrounds (separate config and output)
 
 ```bash
-uv run backgrounds.py                    # all scenes in backgrounds.json
-uv run backgrounds.py -n 2 --only jungle_temple
-uv run backgrounds.py --aspect 1:1       # square instead of the default 3:4 portrait
+uv run scripts/backgrounds.py                    # all scenes in inputs/background_prompts.json
+uv run scripts/backgrounds.py -n 2 --only jungle_temple
+uv run scripts/backgrounds.py --aspect 1:1       # square instead of the default 3:4 portrait
 ```
 
-- Input: `backgrounds.json` (same format as prompts.json: `node`, `category`, `prompt`,
+- Input: `inputs/background_prompts.json` (same format as character_prompts.json: `node`, `category`, `prompt`,
   plus an optional `"aspect"` per node: 9:16, 16:9, 1:1, 4:3, 3:4).
-- Output: `output_backgrounds/<node>/<node>_1.png, <node>_2.png ...` - full images,
-  no cutout, nothing mixed with the stickers in `output/`.
-- Finished scenes are remembered in `backgrounds.done.json` (stickers use `done.json`).
-- Same options and safety pacing as generate.py (`--wait`, `--model`, `--redo`, ...).
+- Output: `output/background/<node>/<node>_1.png, <node>_2.png ...` - full images,
+  no cutout, kept apart from the stickers in `output/character/`.
+- Finished scenes are remembered in `state/background_prompts.done.json` (stickers use `state/character_prompts.done.json`).
+- Same options and safety pacing as scripts/generate.py (`--wait`, `--model`, `--redo`, ...).
 - Prompts ask for a pure environment (no creatures) with a calmer centre, so a
   sticker can be placed on top later.
+
+## Attachable items (wings, weapons, hats ...)
+
+```bash
+uv run scripts/items.py                          # all items in inputs/item_prompts.json
+uv run scripts/items.py -n 2 --only flame_greatsword starry_wizard_hat
+```
+
+- Input: `inputs/item_prompts.json` (same format: `node`, `category`, `prompt`).
+  20 items: wings (angel, bat, crystal fairy, mechanical), weapons (flame
+  greatsword, frost katana, bone axe, thunder spear, crystal staff), headwear
+  (wizard hat, demon crown, pharaoh headdress, samurai helmet), armor (two
+  shields, pauldrons, vine gauntlet) and accessories (phoenix cape, shadow
+  cloak, sunstone amulet).
+- Prompts ask for the item alone (no character, hands or mannequin), straight-on
+  view, wings symmetric from the back, weapons vertical, on a flat chroma-key
+  background with no outline - so the cutout shows only the item.
+- Output: `output/item/original/<node>/<node>_1.png` and the transparent
+  `output/item/cutout/<node>/<node>_1_cutout.png` (no noborder step: items never
+  have an outline). `catalog/items.json` points `file` at the cutout.
+- Finished items are remembered in `state/item_prompts.done.json`. Same pacing and
+  options as scripts/generate.py.
 
 ## Export for your app (no prompts, with BlurHash)
 
 ```bash
-uv run export.py                 # -> export/stickers.json and export/backgrounds.json
-uv run export.py --only backgrounds
-uv run export.py --bg "#000000"  # colour behind transparent stickers for the hash
+uv run scripts/export.py                 # -> catalog/stickers.json, backgrounds.json, items.json
+uv run scripts/export.py --only backgrounds
+uv run scripts/export.py --bg "#000000"  # colour behind transparent stickers for the hash
 ```
 
 Each node keeps every input field except `prompt`, plus an `images` list:
 
 ```json
 {"node": "red_yellow_dragon", "category": ["Dragon", "Fire", "Light", "Legendary"],
- "images": [{"file": "output/cutout/red_yellow_dragon/red_yellow_dragon_1_cutout.png",
-             "original": "output/original/red_yellow_dragon/red_yellow_dragon_1.png",
+ "images": [{"file": "output/character/cutout/red_yellow_dragon/red_yellow_dragon_1_cutout.png",
              "width": 911, "height": 965, "blurhash": "UrK_n7xu~Wof-;Rjs;t7?HR*WBofofR*WAof"}]}
 ```
 
-- Stickers point `file` at the best transparent version: `output/noborder`
-  (from unborder.py) > `output/cutout` > the original. `--with-border` uses `output/cutout`;
+- Stickers point `file` at the best transparent version: `output/character/noborder`
+  (from scripts/unborder.py) > `output/character/cutout` > the original. `--with-border` uses `output/character/cutout`;
   backgrounds have only `file`. Paths are relative to this folder.
 - `blurhash` (https://blurha.sh) is a short string your app decodes into a
   blurred placeholder while the real image loads. Transparent stickers are
   hashed on top of `--bg` (default white) because BlurHash has no transparency.
 - Nodes without images yet are left out (`--include-empty` keeps them with `images: []`).
-- Hashes are cached in `export/.blurhash_cache.json`; re-runs only hash new images.
+- Hashes are cached in `catalog/.blurhash_cache.json`; re-runs only hash new images.
 
 ## Transparent cutouts (automatic)
 
-Every image `generate.py` makes also gets a transparent copy:
-`output/original/red_dragon/red_dragon_1.png` -> `output/cutout/red_dragon/red_dragon_1_cutout.png`
+Every image `scripts/generate.py` makes also gets a transparent copy:
+`output/character/original/red_dragon/red_dragon_1.png` -> `output/character/cutout/red_dragon/red_dragon_1_cutout.png`
 (background removed, cropped with a small margin).
 
 **Prompts should ask for a flat chroma-key background.** All prompts in
-`prompts.json` end with a block asking for a perfectly flat pure green
+`inputs/character_prompts.json` end with a block asking for a perfectly flat pure green
 (`#00FF00`) background and NO outline / white border (the creature's edge sits
 directly on the background). Creatures that
 contain green use magenta (`#FF00FF`), blue (`#0000FF`) or orange (`#FF8000`)
 instead, so the background colour never appears on the creature. Copy that
 ending when you add new nodes.
 
-Cutout modes (`--cutout-mode` in generate.py, `--mode` in cutout.py):
+Cutout modes (`--cutout-mode` in scripts/generate.py, `--mode` in scripts/cutout.py):
 
 - `key` (default): detects the flat background colour from the image border,
   removes it (also enclosed pockets, e.g. between legs), smooths the edge and
@@ -138,10 +349,10 @@ Cutout modes (`--cutout-mode` in generate.py, `--mode` in cutout.py):
 - `white`: simple flood fill of the edge colour, no edge smoothing.
 
 ```bash
-uv run generate.py -n 4                    # generate + auto cutout (key mode)
-uv run generate.py --sticker -n 4          # also add a sticker + green-background hint to prompts
-uv run generate.py --no-cutout             # generate only
-uv run cutout.py output/ --redo            # redo cutouts for everything in output/original
+uv run scripts/generate.py -n 4                    # generate + auto cutout (key mode)
+uv run scripts/generate.py --sticker -n 4          # also add a sticker + green-background hint to prompts
+uv run scripts/generate.py --no-cutout             # generate only
+uv run scripts/cutout.py output/character/ --redo            # redo cutouts for everything in output/character/original
 ```
 
 - `--no-trim` keeps the full canvas size instead of cropping.
@@ -149,8 +360,8 @@ uv run cutout.py output/ --redo            # redo cutouts for everything in outp
 ## Remove the white sticker outline
 
 ```bash
-uv run unborder.py output/                 # every cutout -> output/noborder/<node>/<node>_1.png
-uv run unborder.py output/cutout/crystal_unicorn_paladin --gentle --redo
+uv run scripts/unborder.py output/character/                 # every cutout -> output/character/noborder/<node>/<node>_1.png
+uv run scripts/unborder.py output/character/cutout/crystal_unicorn_paladin --gentle --redo
 ```
 
 - For stickers generated before the prompts dropped the outline. New stickers
@@ -167,15 +378,15 @@ uv run unborder.py output/cutout/crystal_unicorn_paladin --gentle --redo
 ## Palette swap (recolour like indexed-colour sprites)
 
 ```bash
-uv run palette.py extract output/                     # all cutouts -> output/palette/<node>/
-uv run palette.py variants output/palette/            # hue-rotated variants of everything
-uv run palette.py apply output/palette/red_yellow_dragon/red_yellow_dragon_1_palette.json \
+uv run scripts/palette.py extract output/character/                     # all cutouts -> output/character/palette/<node>/
+uv run scripts/palette.py variants output/character/palette/            # hue-rotated variants of everything
+uv run scripts/palette.py apply output/character/palette/red_yellow_dragon/red_yellow_dragon_1_palette.json \
     --set 1:hue=210 --name ice                        # one recolour
 ```
 
 `extract` writes per image: `<name>_indexed.png` (real 8-bit palette PNG, 128
 colours), `<name>_palette.json` (editable colour table) and `<name>_swatch.png`
-(shows the colour families). Recolours go to `output/recolor/<node>/<name>_<variant>.png`.
+(shows the colour families). Recolours go to `output/character/recolor/<node>/<name>_<variant>.png`.
 
 The colours are grouped into families (group 0 = whites/greys/blacks incl. the
 sticker outline, then e.g. "red", "cyan"). Edit a family, and all its shades move
