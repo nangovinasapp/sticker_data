@@ -43,7 +43,7 @@ from pathlib import Path
 import cutout
 
 HERE = Path(__file__).resolve().parent
-STICKER_HINT = ("die-cut sticker with a thick white outline, centered, fully visible, on a "
+STICKER_HINT = ("centered and fully visible, no outline and no white border, on a "
                 "perfectly flat solid pure chroma-key green (#00FF00) background with no "
                 "gradient, no shadow and no glow on the background, no green on the subject, "
                 "no text")

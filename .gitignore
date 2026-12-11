@@ -4,3 +4,8 @@ done.txt
 done.json
 backgrounds.done.json
 export/.blurhash_cache.json
+
+# generated images kept only on this machine
+output/original/
+output/cutout/
+.DS_Store

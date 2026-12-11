@@ -12,11 +12,14 @@ Output item (stickers):
       "node": "red_yellow_dragon",
       "category": ["Dragon", "Fire", "Light", "Legendary"],
       "images": [
-        {"file": "output/cutout/red_yellow_dragon/red_yellow_dragon_1_cutout.png",
+        {"file": "output/noborder/red_yellow_dragon/red_yellow_dragon_1.png",
          "original": "output/original/red_yellow_dragon/red_yellow_dragon_1.png",
          "width": 911, "height": 965, "blurhash": "LVC%j1Ip4V-o_1IpIV%Ki_NHkWxs"}
       ]
     }
+For stickers, "file" is the best transparent version that exists:
+output/noborder (outline removed by unborder.py) > output/cutout > the original.
+--with-border uses output/cutout even when a noborder version exists.
 Backgrounds are the same without "original". Every field from the input except
 "prompt" is kept (e.g. "aspect"). Paths are relative to this project folder.
 
@@ -108,7 +111,8 @@ def rel(p: Path) -> str:
         return p.resolve().as_posix()
 
 
-def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool) -> None:
+def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool,
+               with_border: bool = False) -> None:
     input_name, out_folder, layout = EXPORTS[name]
     input_path = HERE / input_name
     if not input_path.exists():
@@ -124,8 +128,9 @@ def export_one(name: str, hasher: Hasher, out_dir: Path, include_empty: bool) ->
         images = []
         if layout == "split":
             for orig in numbered_images(root / "original" / folder, folder):
+                nob = root / "noborder" / folder / f"{orig.stem}.png"
                 cut = root / "cutout" / folder / f"{orig.stem}_cutout.png"
-                shown = cut if cut.exists() else orig
+                shown = next((f for f in ([cut] if with_border else [nob, cut]) if f.exists()), orig)
                 images.append({"file": rel(shown), "original": rel(orig), **hasher.info(shown)})
         else:
             for img in numbered_images(root / folder, folder):
@@ -156,6 +161,8 @@ def main() -> None:
                     help="BlurHash detail on the longer side (1-9, default 4)")
     ap.add_argument("--bg", default="#ffffff",
                     help="colour behind transparent stickers when hashing (default white)")
+    ap.add_argument("--with-border", action="store_true",
+                    help="stickers: use output/cutout (with outline) instead of output/noborder")
     ap.add_argument("--include-empty", action="store_true",
                     help="also export nodes that have no images yet (images: [])")
     args = ap.parse_args()
@@ -165,7 +172,7 @@ def main() -> None:
     out_dir = Path(args.out)
     hasher = Hasher(out_dir / ".blurhash_cache.json", args.components, args.bg)
     for name in ([args.only] if args.only else EXPORTS):
-        export_one(name, hasher, out_dir, args.include_empty)
+        export_one(name, hasher, out_dir, args.include_empty, args.with_border)
     hasher.save()
     print(f"({hasher.new} new hash{'es' if hasher.new != 1 else ''} computed)")
 

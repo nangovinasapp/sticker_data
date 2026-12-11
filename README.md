@@ -104,7 +104,8 @@ Each node keeps every input field except `prompt`, plus an `images` list:
              "width": 911, "height": 965, "blurhash": "UrK_n7xu~Wof-;Rjs;t7?HR*WBofofR*WAof"}]}
 ```
 
-- Stickers point `file` at the transparent cutout (falls back to the original);
+- Stickers point `file` at the best transparent version: `output/noborder`
+  (from unborder.py) > `output/cutout` > the original. `--with-border` uses `output/cutout`;
   backgrounds have only `file`. Paths are relative to this folder.
 - `blurhash` (https://blurha.sh) is a short string your app decodes into a
   blurred placeholder while the real image loads. Transparent stickers are
@@ -120,7 +121,8 @@ Every image `generate.py` makes also gets a transparent copy:
 
 **Prompts should ask for a flat chroma-key background.** All prompts in
 `prompts.json` end with a block asking for a perfectly flat pure green
-(`#00FF00`) background plus a thick white sticker outline. Creatures that
+(`#00FF00`) background and NO outline / white border (the creature's edge sits
+directly on the background). Creatures that
 contain green use magenta (`#FF00FF`), blue (`#0000FF`) or orange (`#FF8000`)
 instead, so the background colour never appears on the creature. Copy that
 ending when you add new nodes.
@@ -143,6 +145,24 @@ uv run cutout.py output/ --redo            # redo cutouts for everything in outp
 ```
 
 - `--no-trim` keeps the full canvas size instead of cropping.
+
+## Remove the white sticker outline
+
+```bash
+uv run unborder.py output/                 # every cutout -> output/noborder/<node>/<node>_1.png
+uv run unborder.py output/cutout/crystal_unicorn_paladin --gentle --redo
+```
+
+- For stickers generated before the prompts dropped the outline. New stickers
+  have no outline, so they don't need this step.
+- Measures the white outline's width on each image (usually 17-22 px) and peels
+  only that band, plus flat sticker-white fill between wings/legs and faint
+  traces of the old edge. The new edge is smoothed with no white halo.
+- White inside the creature (eyes, scales, water, crystal) is kept.
+- `--gentle`: for very white creatures, if they lose a bit of their own white
+  at the edge (may leave a few sticker-white patches).
+- `--strength 0.8` / `1.3`: peel less / more than the measured width.
+- Cutouts are never changed; existing results are skipped unless `--redo`.
 
 ## Palette swap (recolour like indexed-colour sprites)
 
