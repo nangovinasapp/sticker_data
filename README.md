@@ -28,6 +28,7 @@ prompts, `.done.json`) is for producing the data.
 | `catalog/stickers.json` | characters / monsters | `output/character/noborder/<node>/<node>_N.png` - transparent PNG, no outline |
 | `catalog/backgrounds.json` | card backgrounds | `output/background/<node>/<node>_N.png` - full image, 3:4 portrait (896x1200) |
 | `catalog/items.json` | wings, weapons, hats, armor ... | `output/item/cutout/<node>/<node>_N_cutout.png` - transparent PNG |
+| `catalog/data_config.json` | every category of the app, with the nodes in each | - (refers to the files above by `node`) |
 
 Original renders (green-screen) and cutouts with the white outline are **not**
 pushed; the JSON never points at them.
@@ -62,6 +63,43 @@ A list of nodes. Each node:
 | `aspect` | string, optional | Only if set in the input (e.g. `"1:1"`). |
 
 Prompts are never exported.
+
+### `data_config.json` - the app's categories
+
+All categories from the three catalogs merged into one sorted list (each
+category once, even if spelled with different case or spaces), with the nodes
+that carry it, grouped by catalog. Use it to build category menus/filters, then
+look the nodes up in the matching catalog file by `node`.
+
+```json
+{
+  "sources": {"backgrounds": "catalog/backgrounds.json", "items": "catalog/items.json",
+              "stickers": "catalog/stickers.json"},
+  "category_count": 81,
+  "categories": [
+    {
+      "name": "Fire",
+      "slug": "fire",
+      "count": 13,
+      "nodes": {
+        "backgrounds": ["volcanic_crater", "dragon_lair_treasure"],
+        "items": ["flame_greatsword", "samurai_kabuto_helmet", "dragon_scale_shield", "phoenix_feather_cape"],
+        "stickers": ["red_yellow_dragon", "obsidian_magma_dragon", "..."]
+      }
+    }
+  ]
+}
+```
+
+| Field | Meaning |
+|---|---|
+| `sources` | Catalog name -> file. The keys are also the keys of every `nodes` object. |
+| `categories[].name` | Display name. Sorted A-Z. |
+| `categories[].slug` | Lower-case id (`ancient_egypt`), safe for URLs and keys. |
+| `categories[].count` | Total nodes in this category across all catalogs. |
+| `categories[].nodes.<catalog>` | Node ids in that catalog with this category (empty list if none). |
+
+Only nodes that have images are included, so every id can be found in its catalog.
 
 ### Option A - git submodule (recommended: versioned, works offline)
 
@@ -302,7 +340,7 @@ uv run scripts/items.py -n 2 --only flame_greatsword starry_wizard_hat
 ## Export for your app (no prompts, with BlurHash)
 
 ```bash
-uv run scripts/export.py                 # -> catalog/stickers.json, backgrounds.json, items.json
+uv run scripts/export.py                 # -> catalog/stickers.json, backgrounds.json, items.json + data_config.json
 uv run scripts/export.py --only backgrounds
 uv run scripts/export.py --bg "#000000"  # colour behind transparent stickers for the hash
 ```

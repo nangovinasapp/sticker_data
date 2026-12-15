@@ -278,6 +278,7 @@ def run_export(input_path: Path, out_root: Path, args: argparse.Namespace) -> No
     export.export_config(name, input_path, out_root, "flat" if args.flat else "split",
                          hasher, HERE / "catalog", include_empty=False, with_border=False)
     hasher.save()
+    export.build_data_config(HERE / "catalog")  # categories merged across all catalogs
 
 
 def generate_nodes(todo: list[dict], args: argparse.Namespace, out_root: Path,

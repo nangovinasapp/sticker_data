@@ -1,0 +1,1280 @@
+{
+  "sources": {
+    "backgrounds": "catalog/backgrounds.json",
+    "items": "catalog/items.json",
+    "stickers": "catalog/stickers.json"
+  },
+  "category_count": 81,
+  "categories": [
+    {
+      "name": "Accessory",
+      "slug": "accessory",
+      "count": 3,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "phoenix_feather_cape",
+          "shadow_tattered_cloak",
+          "sunstone_amulet"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Ancient",
+      "slug": "ancient",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "jungle_temple"
+        ],
+        "items": [
+          "sunstone_amulet"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Ancient Egypt",
+      "slug": "ancient_egypt",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [
+          "desert_pharaoh_tomb"
+        ],
+        "items": [
+          "golden_pharaoh_headdress"
+        ],
+        "stickers": [
+          "desert_pharaoh_sphinx",
+          "crystal_scarab_guardian"
+        ]
+      }
+    },
+    {
+      "name": "Aqua",
+      "slug": "aqua",
+      "count": 3,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "coral_mermaid_warrior",
+          "tidal_kraken_overlord",
+          "aurora_sky_whale"
+        ]
+      }
+    },
+    {
+      "name": "Armor",
+      "slug": "armor",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "holy_knight_shield",
+          "dragon_scale_shield",
+          "spiked_shoulder_pauldrons",
+          "emerald_vine_gauntlet"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Beast",
+      "slug": "beast",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "dragon_bone_axe"
+        ],
+        "stickers": [
+          "frost_fang_wolf",
+          "desert_pharaoh_sphinx",
+          "crystal_unicorn_paladin",
+          "magma_salamander",
+          "glacier_mammoth_titan",
+          "ember_fox_spirit"
+        ]
+      }
+    },
+    {
+      "name": "Beast-Warrior",
+      "slug": "beast_warrior",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "obsidian_minotaur_warlord"
+        ]
+      }
+    },
+    {
+      "name": "Calm",
+      "slug": "calm",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [
+          "coral_reef_lagoon",
+          "frozen_glacier_cavern",
+          "floating_sky_islands",
+          "cherry_blossom_shrine"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Castle",
+      "slug": "castle",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "dark_demon_castle"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Cave",
+      "slug": "cave",
+      "count": 3,
+      "nodes": {
+        "backgrounds": [
+          "frozen_glacier_cavern",
+          "crystal_cavern",
+          "dragon_lair_treasure"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "City",
+      "slug": "city",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "steampunk_factory_city",
+          "neon_cyber_city"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Cosmic",
+      "slug": "cosmic",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [
+          "cosmic_void_rift"
+        ],
+        "items": [
+          "starry_wizard_hat"
+        ],
+        "stickers": [
+          "starlight_sorceress",
+          "void_eye_psychic",
+          "lunar_owl_sage",
+          "gravity_orb_sorcerer",
+          "aurora_sky_whale"
+        ]
+      }
+    },
+    {
+      "name": "Crystal",
+      "slug": "crystal",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [
+          "crystal_cavern"
+        ],
+        "items": [
+          "crystal_fairy_wings",
+          "arcane_crystal_staff"
+        ],
+        "stickers": [
+          "crystal_unicorn_paladin",
+          "radiant_prism_knight"
+        ]
+      }
+    },
+    {
+      "name": "Cyber",
+      "slug": "cyber",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "neon_cyber_city"
+        ],
+        "items": [],
+        "stickers": [
+          "cyber_blade_hunter"
+        ]
+      }
+    },
+    {
+      "name": "Danger",
+      "slug": "danger",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "volcanic_crater"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Dark",
+      "slug": "dark",
+      "count": 20,
+      "nodes": {
+        "backgrounds": [
+          "haunted_graveyard",
+          "dark_demon_castle",
+          "cosmic_void_rift",
+          "swamp_of_shadows"
+        ],
+        "items": [
+          "demon_bat_wings",
+          "horned_demon_crown",
+          "spiked_shoulder_pauldrons",
+          "shadow_tattered_cloak"
+        ],
+        "stickers": [
+          "obsidian_magma_dragon",
+          "crimson_samurai_spirit",
+          "venom_widow_queen",
+          "shadow_jester_fiend",
+          "undead_bone_knight",
+          "void_eye_psychic",
+          "inferno_demon_lord",
+          "blood_moon_vampire_count",
+          "plague_mushroom_wraith",
+          "gravity_orb_sorcerer",
+          "thorn_rose_witch",
+          "obsidian_minotaur_warlord"
+        ]
+      }
+    },
+    {
+      "name": "Deep Sea",
+      "slug": "deep_sea",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "deep_ocean_abyss"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Desert",
+      "slug": "desert",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "desert_pharaoh_tomb"
+        ],
+        "items": [],
+        "stickers": [
+          "sandstorm_scorpion_king"
+        ]
+      }
+    },
+    {
+      "name": "Dinosaur",
+      "slug": "dinosaur",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "iron_jaw_tyrannosaur"
+        ]
+      }
+    },
+    {
+      "name": "Dragon",
+      "slug": "dragon",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "dragon_scale_shield"
+        ],
+        "stickers": [
+          "red_yellow_dragon",
+          "obsidian_magma_dragon",
+          "celestial_dragon_monk"
+        ]
+      }
+    },
+    {
+      "name": "Earth",
+      "slug": "earth",
+      "count": 17,
+      "nodes": {
+        "backgrounds": [
+          "jungle_temple",
+          "crystal_cavern",
+          "enchanted_forest",
+          "desert_pharaoh_tomb"
+        ],
+        "items": [
+          "dragon_bone_axe",
+          "golden_pharaoh_headdress",
+          "emerald_vine_gauntlet"
+        ],
+        "stickers": [
+          "thunder_titan_golem",
+          "emerald_forest_guardian",
+          "desert_pharaoh_sphinx",
+          "iron_jaw_tyrannosaur",
+          "sandstorm_scorpion_king",
+          "jade_serpent_empress",
+          "arcane_steam_mech",
+          "crystal_scarab_guardian",
+          "rune_dwarf_berserker",
+          "obsidian_minotaur_warlord"
+        ]
+      }
+    },
+    {
+      "name": "Elegant",
+      "slug": "elegant",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "starry_wizard_hat"
+        ],
+        "stickers": [
+          "lotus_warrior",
+          "starlight_sorceress",
+          "jade_serpent_empress",
+          "thorn_rose_witch"
+        ]
+      }
+    },
+    {
+      "name": "Epic",
+      "slug": "epic",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [
+          "volcanic_crater",
+          "celestial_sky_sanctuary",
+          "dark_demon_castle",
+          "storm_plains",
+          "desert_pharaoh_tomb",
+          "thunder_mountain_peaks",
+          "dragon_lair_treasure"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Fairy",
+      "slug": "fairy",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [
+          "enchanted_forest"
+        ],
+        "items": [
+          "crystal_fairy_wings"
+        ],
+        "stickers": [
+          "lotus_warrior",
+          "clockwork_archangel"
+        ]
+      }
+    },
+    {
+      "name": "Fantasy",
+      "slug": "fantasy",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "floating_sky_islands"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Fiend",
+      "slug": "fiend",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [
+          "dark_demon_castle"
+        ],
+        "items": [
+          "demon_bat_wings",
+          "horned_demon_crown",
+          "spiked_shoulder_pauldrons"
+        ],
+        "stickers": [
+          "shadow_jester_fiend",
+          "inferno_demon_lord",
+          "blood_moon_vampire_count"
+        ]
+      }
+    },
+    {
+      "name": "Fire",
+      "slug": "fire",
+      "count": 13,
+      "nodes": {
+        "backgrounds": [
+          "volcanic_crater",
+          "dragon_lair_treasure"
+        ],
+        "items": [
+          "flame_greatsword",
+          "samurai_kabuto_helmet",
+          "dragon_scale_shield",
+          "phoenix_feather_cape"
+        ],
+        "stickers": [
+          "red_yellow_dragon",
+          "obsidian_magma_dragon",
+          "phoenix_flame_monarch",
+          "inferno_demon_lord",
+          "magma_salamander",
+          "rune_dwarf_berserker",
+          "ember_fox_spirit"
+        ]
+      }
+    },
+    {
+      "name": "Fish",
+      "slug": "fish",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "abyss_angler_horror"
+        ]
+      }
+    },
+    {
+      "name": "Forest",
+      "slug": "forest",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "enchanted_forest"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Giant",
+      "slug": "giant",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "thunder_titan_golem",
+          "abyssal_leviathan",
+          "tidal_kraken_overlord",
+          "arcane_steam_mech",
+          "glacier_mammoth_titan",
+          "aurora_sky_whale",
+          "obsidian_minotaur_warlord"
+        ]
+      }
+    },
+    {
+      "name": "Graveyard",
+      "slug": "graveyard",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "haunted_graveyard"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Guardian",
+      "slug": "guardian",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "emerald_forest_guardian",
+          "crystal_scarab_guardian"
+        ]
+      }
+    },
+    {
+      "name": "Headwear",
+      "slug": "headwear",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "starry_wizard_hat",
+          "horned_demon_crown",
+          "golden_pharaoh_headdress",
+          "samurai_kabuto_helmet"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Holy",
+      "slug": "holy",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [
+          "celestial_sky_sanctuary"
+        ],
+        "items": [
+          "seraph_feather_wings",
+          "holy_knight_shield"
+        ],
+        "stickers": [
+          "crystal_unicorn_paladin",
+          "radiant_prism_knight"
+        ]
+      }
+    },
+    {
+      "name": "Horror",
+      "slug": "horror",
+      "count": 8,
+      "nodes": {
+        "backgrounds": [
+          "haunted_graveyard",
+          "swamp_of_shadows"
+        ],
+        "items": [
+          "demon_bat_wings",
+          "shadow_tattered_cloak"
+        ],
+        "stickers": [
+          "shadow_jester_fiend",
+          "blood_moon_vampire_count",
+          "plague_mushroom_wraith",
+          "abyss_angler_horror"
+        ]
+      }
+    },
+    {
+      "name": "Ice",
+      "slug": "ice",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [
+          "frozen_glacier_cavern"
+        ],
+        "items": [
+          "frost_rune_katana"
+        ],
+        "stickers": [
+          "frost_fang_wolf",
+          "glacier_mammoth_titan"
+        ]
+      }
+    },
+    {
+      "name": "Industrial",
+      "slug": "industrial",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "steampunk_factory_city"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Insect",
+      "slug": "insect",
+      "count": 3,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "venom_widow_queen",
+          "sandstorm_scorpion_king",
+          "crystal_scarab_guardian"
+        ]
+      }
+    },
+    {
+      "name": "Japanese",
+      "slug": "japanese",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [
+          "cherry_blossom_shrine"
+        ],
+        "items": [
+          "frost_rune_katana",
+          "samurai_kabuto_helmet"
+        ],
+        "stickers": [
+          "crimson_samurai_spirit",
+          "ember_fox_spirit"
+        ]
+      }
+    },
+    {
+      "name": "Jungle",
+      "slug": "jungle",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "jungle_temple"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Legendary",
+      "slug": "legendary",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "seraph_feather_wings",
+          "thunder_spear",
+          "phoenix_feather_cape"
+        ],
+        "stickers": [
+          "red_yellow_dragon",
+          "phoenix_flame_monarch",
+          "desert_pharaoh_sphinx",
+          "thunderbird_totem"
+        ]
+      }
+    },
+    {
+      "name": "Light",
+      "slug": "light",
+      "count": 17,
+      "nodes": {
+        "backgrounds": [
+          "celestial_sky_sanctuary",
+          "cherry_blossom_shrine"
+        ],
+        "items": [
+          "seraph_feather_wings",
+          "crystal_fairy_wings",
+          "thunder_spear",
+          "holy_knight_shield",
+          "sunstone_amulet"
+        ],
+        "stickers": [
+          "red_yellow_dragon",
+          "lotus_warrior",
+          "starlight_sorceress",
+          "clockwork_archangel",
+          "cyber_blade_hunter",
+          "crystal_unicorn_paladin",
+          "lunar_owl_sage",
+          "celestial_dragon_monk",
+          "aurora_sky_whale",
+          "radiant_prism_knight"
+        ]
+      }
+    },
+    {
+      "name": "Machine",
+      "slug": "machine",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [
+          "steampunk_factory_city",
+          "neon_cyber_city"
+        ],
+        "items": [
+          "mechanical_jet_wings"
+        ],
+        "stickers": [
+          "clockwork_archangel",
+          "cyber_blade_hunter",
+          "iron_jaw_tyrannosaur",
+          "arcane_steam_mech"
+        ]
+      }
+    },
+    {
+      "name": "Martial Arts",
+      "slug": "martial_arts",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "celestial_dragon_monk"
+        ]
+      }
+    },
+    {
+      "name": "Mountain",
+      "slug": "mountain",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "thunder_mountain_peaks"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Mystery",
+      "slug": "mystery",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "shadow_tattered_cloak"
+        ],
+        "stickers": [
+          "void_eye_psychic"
+        ]
+      }
+    },
+    {
+      "name": "Mystic",
+      "slug": "mystic",
+      "count": 7,
+      "nodes": {
+        "backgrounds": [
+          "jungle_temple",
+          "deep_ocean_abyss",
+          "crystal_cavern",
+          "enchanted_forest",
+          "cosmic_void_rift"
+        ],
+        "items": [
+          "arcane_crystal_staff",
+          "sunstone_amulet"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Nature",
+      "slug": "nature",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "emerald_vine_gauntlet"
+        ],
+        "stickers": [
+          "emerald_forest_guardian"
+        ]
+      }
+    },
+    {
+      "name": "Night",
+      "slug": "night",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "haunted_graveyard",
+          "neon_cyber_city"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Ocean",
+      "slug": "ocean",
+      "count": 6,
+      "nodes": {
+        "backgrounds": [
+          "deep_ocean_abyss",
+          "coral_reef_lagoon"
+        ],
+        "items": [],
+        "stickers": [
+          "abyssal_leviathan",
+          "coral_mermaid_warrior",
+          "tidal_kraken_overlord",
+          "abyss_angler_horror"
+        ]
+      }
+    },
+    {
+      "name": "Plains",
+      "slug": "plains",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "storm_plains"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Plant",
+      "slug": "plant",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "emerald_vine_gauntlet"
+        ],
+        "stickers": [
+          "lotus_warrior",
+          "emerald_forest_guardian",
+          "plague_mushroom_wraith",
+          "thorn_rose_witch"
+        ]
+      }
+    },
+    {
+      "name": "Poison",
+      "slug": "poison",
+      "count": 3,
+      "nodes": {
+        "backgrounds": [
+          "swamp_of_shadows"
+        ],
+        "items": [],
+        "stickers": [
+          "venom_widow_queen",
+          "plague_mushroom_wraith"
+        ]
+      }
+    },
+    {
+      "name": "Psychic",
+      "slug": "psychic",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "void_eye_psychic",
+          "gravity_orb_sorcerer"
+        ]
+      }
+    },
+    {
+      "name": "Reptile",
+      "slug": "reptile",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "magma_salamander",
+          "jade_serpent_empress"
+        ]
+      }
+    },
+    {
+      "name": "Rock",
+      "slug": "rock",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "thunder_titan_golem"
+        ]
+      }
+    },
+    {
+      "name": "Royal",
+      "slug": "royal",
+      "count": 9,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "horned_demon_crown",
+          "golden_pharaoh_headdress",
+          "phoenix_feather_cape"
+        ],
+        "stickers": [
+          "venom_widow_queen",
+          "phoenix_flame_monarch",
+          "storm_harpy_empress",
+          "inferno_demon_lord",
+          "sandstorm_scorpion_king",
+          "jade_serpent_empress"
+        ]
+      }
+    },
+    {
+      "name": "Sea Serpent",
+      "slug": "sea_serpent",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "abyssal_leviathan"
+        ]
+      }
+    },
+    {
+      "name": "Shrine",
+      "slug": "shrine",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "cherry_blossom_shrine"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Sky",
+      "slug": "sky",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [
+          "celestial_sky_sanctuary",
+          "floating_sky_islands"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Space",
+      "slug": "space",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "cosmic_void_rift"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Spellcaster",
+      "slug": "spellcaster",
+      "count": 6,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "arcane_crystal_staff",
+          "starry_wizard_hat"
+        ],
+        "stickers": [
+          "starlight_sorceress",
+          "lunar_owl_sage",
+          "gravity_orb_sorcerer",
+          "thorn_rose_witch"
+        ]
+      }
+    },
+    {
+      "name": "Spirit",
+      "slug": "spirit",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "frost_fang_wolf",
+          "ember_fox_spirit"
+        ]
+      }
+    },
+    {
+      "name": "Steampunk",
+      "slug": "steampunk",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [
+          "steampunk_factory_city"
+        ],
+        "items": [
+          "mechanical_jet_wings"
+        ],
+        "stickers": [
+          "clockwork_archangel",
+          "iron_jaw_tyrannosaur",
+          "arcane_steam_mech"
+        ]
+      }
+    },
+    {
+      "name": "Swamp",
+      "slug": "swamp",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "swamp_of_shadows"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Sword",
+      "slug": "sword",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "flame_greatsword",
+          "frost_rune_katana"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Thunder",
+      "slug": "thunder",
+      "count": 6,
+      "nodes": {
+        "backgrounds": [
+          "storm_plains",
+          "thunder_mountain_peaks"
+        ],
+        "items": [
+          "thunder_spear"
+        ],
+        "stickers": [
+          "thunder_titan_golem",
+          "storm_harpy_empress",
+          "thunderbird_totem"
+        ]
+      }
+    },
+    {
+      "name": "Treasure",
+      "slug": "treasure",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "dragon_lair_treasure"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Trickster",
+      "slug": "trickster",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "shadow_jester_fiend"
+        ]
+      }
+    },
+    {
+      "name": "Tropical",
+      "slug": "tropical",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "coral_reef_lagoon"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Undead",
+      "slug": "undead",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "crimson_samurai_spirit",
+          "undead_bone_knight"
+        ]
+      }
+    },
+    {
+      "name": "Viking",
+      "slug": "viking",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "rune_dwarf_berserker"
+        ]
+      }
+    },
+    {
+      "name": "Volcanic",
+      "slug": "volcanic",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "obsidian_magma_dragon",
+          "magma_salamander"
+        ]
+      }
+    },
+    {
+      "name": "Volcano",
+      "slug": "volcano",
+      "count": 1,
+      "nodes": {
+        "backgrounds": [
+          "volcanic_crater"
+        ],
+        "items": [],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Warrior",
+      "slug": "warrior",
+      "count": 13,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "flame_greatsword",
+          "dragon_bone_axe",
+          "samurai_kabuto_helmet",
+          "holy_knight_shield",
+          "dragon_scale_shield",
+          "spiked_shoulder_pauldrons"
+        ],
+        "stickers": [
+          "crimson_samurai_spirit",
+          "cyber_blade_hunter",
+          "undead_bone_knight",
+          "coral_mermaid_warrior",
+          "celestial_dragon_monk",
+          "rune_dwarf_berserker",
+          "radiant_prism_knight"
+        ]
+      }
+    },
+    {
+      "name": "Water",
+      "slug": "water",
+      "count": 9,
+      "nodes": {
+        "backgrounds": [
+          "deep_ocean_abyss",
+          "coral_reef_lagoon",
+          "frozen_glacier_cavern"
+        ],
+        "items": [],
+        "stickers": [
+          "abyssal_leviathan",
+          "frost_fang_wolf",
+          "coral_mermaid_warrior",
+          "tidal_kraken_overlord",
+          "glacier_mammoth_titan",
+          "abyss_angler_horror"
+        ]
+      }
+    },
+    {
+      "name": "Weapon",
+      "slug": "weapon",
+      "count": 5,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "flame_greatsword",
+          "frost_rune_katana",
+          "dragon_bone_axe",
+          "thunder_spear",
+          "arcane_crystal_staff"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Wind",
+      "slug": "wind",
+      "count": 6,
+      "nodes": {
+        "backgrounds": [
+          "floating_sky_islands",
+          "storm_plains",
+          "thunder_mountain_peaks"
+        ],
+        "items": [
+          "mechanical_jet_wings"
+        ],
+        "stickers": [
+          "storm_harpy_empress",
+          "thunderbird_totem"
+        ]
+      }
+    },
+    {
+      "name": "Winged Beast",
+      "slug": "winged_beast",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "phoenix_flame_monarch",
+          "storm_harpy_empress",
+          "lunar_owl_sage",
+          "thunderbird_totem"
+        ]
+      }
+    },
+    {
+      "name": "Wings",
+      "slug": "wings",
+      "count": 4,
+      "nodes": {
+        "backgrounds": [],
+        "items": [
+          "seraph_feather_wings",
+          "demon_bat_wings",
+          "crystal_fairy_wings",
+          "mechanical_jet_wings"
+        ],
+        "stickers": []
+      }
+    },
+    {
+      "name": "Zombie",
+      "slug": "zombie",
+      "count": 2,
+      "nodes": {
+        "backgrounds": [],
+        "items": [],
+        "stickers": [
+          "undead_bone_knight",
+          "blood_moon_vampire_count"
+        ]
+      }
+    }
+  ]
+}

@@ -3,6 +3,7 @@ generated image files with their size and a BlurHash (https://blurha.sh) each.
 
 Usage:
     uv run scripts/export.py                       # -> catalog/stickers.json, backgrounds.json, items.json
+                                                   #    + catalog/data_config.json (all categories)
     uv run scripts/export.py --only stickers       # just one of them
     uv run scripts/export.py --bg "#000000"        # colour behind transparent stickers for the hash
     uv run scripts/export.py --include-empty       # keep nodes that have no images yet
@@ -159,6 +160,61 @@ def export_config(name: str, input_path: Path, root: Path, layout: str, hasher: 
     print(f"{name}: {len(items)} nodes, {total_images} images -> {rel(out_file)}{skipped}")
 
 
+CONFIG_NAME = "data_config.json"
+
+
+def slugify(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", "_", text.casefold()).strip("_") or "category"
+
+
+def build_data_config(out_dir: Path) -> Path | None:
+    """Write <out_dir>/data_config.json: every category from all catalogs, merged
+    into one list (duplicates and case differences collapse into one), each with
+    the nodes that carry it, grouped by catalog."""
+    catalogs: dict[str, list] = {}
+    for f in sorted(out_dir.glob("*.json")):
+        if f.name.startswith(".") or f.name == CONFIG_NAME:  # cache / this file
+            continue
+        try:
+            nodes = json.loads(f.read_text(encoding="utf-8"))
+        except json.JSONDecodeError:
+            print(f"  {f.name}: not valid JSON, skipped in {CONFIG_NAME}")
+            continue
+        if isinstance(nodes, list) and all(isinstance(n, dict) and "node" in n for n in nodes):
+            catalogs[f.stem] = nodes
+    if not catalogs:
+        return None
+    kinds = list(catalogs)
+    merged: dict[str, dict] = {}  # casefolded name -> entry
+    for stem, nodes in catalogs.items():
+        for node in nodes:
+            for raw in node.get("category", []) or []:
+                name = " ".join(str(raw).split())
+                if not name:
+                    continue
+                entry = merged.setdefault(name.casefold(), {
+                    "name": name, "slug": slugify(name),
+                    "nodes": {k: [] for k in kinds}})
+                bucket = entry["nodes"][stem]
+                if node["node"] not in bucket:
+                    bucket.append(node["node"])
+
+    categories = []
+    for entry in sorted(merged.values(), key=lambda e: e["name"].casefold()):
+        entry["count"] = sum(len(v) for v in entry["nodes"].values())
+        categories.append({"name": entry["name"], "slug": entry["slug"],
+                           "count": entry["count"], "nodes": entry["nodes"]})
+    config = {
+        "sources": {k: rel(out_dir / f"{k}.json") for k in kinds},
+        "category_count": len(categories),
+        "categories": categories,
+    }
+    out = out_dir / CONFIG_NAME
+    out.write_text(json.dumps(config, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"{CONFIG_NAME}: {len(categories)} categories from {', '.join(kinds)} -> {rel(out)}")
+    return out
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description="Export app JSON with BlurHash, without prompts")
     ap.add_argument("--only", choices=list(EXPORTS), help="export just one config")
@@ -180,6 +236,7 @@ def main() -> None:
     for name in ([args.only] if args.only else EXPORTS):
         export_one(name, hasher, out_dir, args.include_empty, args.with_border)
     hasher.save()
+    build_data_config(out_dir)
     print(f"({hasher.new} new hash{'es' if hasher.new != 1 else ''} computed)")
 
 
