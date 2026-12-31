@@ -1,5 +1,5 @@
 {
-  "enable_image_help": false,
+  "enable_image_help": true,
   "apps": [
     {
       "app_name": "Sticker",
