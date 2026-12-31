@@ -1,0 +1,15 @@
+{
+  "enable_image_help": false,
+  "apps": [
+    {
+      "app_name": "Sticker",
+      "app_thumb": "https://play-lh.googleusercontent.com/pcsb/AEecphbWAI9m3VRKsB5XaoQHW88D5TklcPngIn6JmYdjHYonFMmJ8QCXo3zy1hVCeWJ7QtbVQsjsbF_6ebSmr6ZyQ08-7O4caMIi=s512",
+      "app_link": "https://nielsezeka.github.io/open.html?android=com.vinasapp.summonstudio&scheme=summonstudio"
+    },
+    {
+      "app_name": "Meme",
+      "app_thumb": "https://play-lh.googleusercontent.com/XkLuO7alyedQvH_Ecc91mUdAKrhfdDOZTWT7CzCT44FS5WZqaZuvBRRtGDoo63sNsZC7haTyWyLXNSFfCERamXk=s512",
+      "app_link": "https://nielsezeka.github.io/open.html?android=com.vinasapp.code_canyon_meme_creator&scheme=code_canyon_meme_creator"
+    }
+  ]
+}
